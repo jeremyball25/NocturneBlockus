@@ -1,3 +1,0 @@
-blockus:copper_jack_o_lantern
-blockus:redstone_o_lantern
-blockus:soul_o_lantern
