@@ -1,0 +1,18 @@
+package com.brand.blockus.utils.helper;
+
+import net.minecraft.world.item.DyeColor;
+
+public class BlockOrder {
+    public static final DyeColor[] COLOR = {
+        DyeColor.WHITE, DyeColor.LIGHT_GRAY, DyeColor.GRAY, DyeColor.BLACK,
+        DyeColor.BROWN, DyeColor.RED, DyeColor.ORANGE, DyeColor.YELLOW,
+        DyeColor.LIME, DyeColor.GREEN, DyeColor.CYAN, DyeColor.LIGHT_BLUE,
+        DyeColor.BLUE, DyeColor.PURPLE, DyeColor.MAGENTA, DyeColor.PINK
+    };
+
+    public static final WoodMaps[] WOOD = {
+        WoodMaps.OAK, WoodMaps.SPRUCE, WoodMaps.BIRCH, WoodMaps.JUNGLE,
+        WoodMaps.ACACIA, WoodMaps.DARK_OAK, WoodMaps.MANGROVE, WoodMaps.CHERRY,
+        WoodMaps.BAMBOO, WoodMaps.CRIMSON, WoodMaps.WARPED
+    };
+}

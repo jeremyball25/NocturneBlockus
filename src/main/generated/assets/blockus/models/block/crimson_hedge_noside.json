@@ -1,0 +1,6 @@
+{
+  "parent": "blockus:block/template_hedge_noside",
+  "textures": {
+    "texture": "minecraft:block/nether_wart_block"
+  }
+}

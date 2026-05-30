@@ -1,0 +1,28 @@
+{
+  "values": [
+    "blockus:charred_planks",
+    "blockus:charred_slab",
+    "blockus:charred_pressure_plate",
+    "blockus:charred_fence",
+    "blockus:charred_trapdoor",
+    "blockus:charred_fence_gate",
+    "blockus:charred_stairs",
+    "blockus:charred_button",
+    "blockus:charred_door",
+    "blockus:charred_boat",
+    "blockus:charred_chest_boat",
+    "blockus:charred_sign",
+    "blockus:charred_hanging_sign",
+    "blockus:small_warped_stems",
+    "blockus:small_crimson_stems",
+    "blockus:crimson_mosaic",
+    "blockus:mossy_crimson_planks",
+    "blockus:herringbone_crimson_planks",
+    "blockus:warped_mosaic",
+    "blockus:mossy_warped_planks",
+    "blockus:herringbone_warped_planks",
+    "blockus:charred_mosaic",
+    "blockus:mossy_charred_planks",
+    "blockus:herringbone_charred_planks"
+  ]
+}

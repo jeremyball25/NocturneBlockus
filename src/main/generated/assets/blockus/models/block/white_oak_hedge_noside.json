@@ -1,0 +1,6 @@
+{
+  "parent": "blockus:block/template_hedge_noside",
+  "textures": {
+    "texture": "blockus:block/white_oak_leaves"
+  }
+}

@@ -1,0 +1,18 @@
+﻿{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "building",
+    "key":  {
+                "#":  {
+                          "item":  "blockus:quartz_tiles"
+                      }
+            },
+    "pattern":  [
+                    "#  ",
+                    "## ",
+                    "###"
+                ],
+    "result":  {
+                   "count":  4,
+                   "item":  "blockus:quartz_tile_stairs"
+               }
+}

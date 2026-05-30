@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_asphalt_slab": {
+      "conditions": {
+        "items": [
+          {
+            "items": "blockus:asphalt_slab"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "blockus:blue_asphalt_slab_from_asphalt_slab"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_asphalt_slab"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "blockus:blue_asphalt_slab_from_asphalt_slab"
+    ]
+  }
+}

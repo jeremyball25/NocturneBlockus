@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_blaze_lantern": {
+      "conditions": {
+        "items": [
+          {
+            "items": "blockus:blaze_lantern"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "blockus:blaze_powder"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_blaze_lantern"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "blockus:blaze_powder"
+    ]
+  }
+}

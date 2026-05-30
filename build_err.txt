@@ -1,0 +1,1036 @@
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:3: error: cannot access BlockPos
+import net.minecraft.core.BlockPos;
+                         ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/core/BlockPos.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:4: error: cannot access Direction
+import net.minecraft.core.Direction;
+                         ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/core/Direction.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:5: error: cannot access BlockPlaceContext
+import net.minecraft.world.item.context.BlockPlaceContext;
+                                       ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/item/context/BlockPlaceContext.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:6: error: cannot access Level
+import net.minecraft.world.level.Level;
+                                ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/Level.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:7: error: cannot access Block
+import net.minecraft.world.level.block.Block;
+                                      ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/block/Block.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:8: error: cannot access BlockState
+import net.minecraft.world.level.block.state.BlockState;
+                                            ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/block/state/BlockState.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:9: error: cannot access StateDefinition
+import net.minecraft.world.level.block.state.StateDefinition;
+                                            ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/block/state/StateDefinition.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:10: error: cannot access BlockStateProperties
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+                                                       ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/block/state/properties/BlockStateProperties.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:11: error: cannot access IntegerProperty
+import net.minecraft.world.level.block.state.properties.IntegerProperty;
+                                                       ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/block/state/properties/IntegerProperty.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:12: error: cannot access Orientation
+import net.minecraft.world.level.redstone.Orientation;
+                                         ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/redstone/Orientation.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:15: error: cannot find symbol
+public class AmethystLampBlock extends Block {
+                                       ^
+  symbol: class Block
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:16: error: cannot find symbol
+    public static final IntegerProperty POWER = BlockStateProperties.POWER;
+                        ^
+  symbol:   class IntegerProperty
+  location: class AmethystLampBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:18: error: cannot find symbol
+    public AmethystLampBlock(Properties properties) {
+                             ^
+  symbol:   class Properties
+  location: class AmethystLampBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:23: error: package StateDefinition does not exist
+    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+                                                             ^
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:23: error: cannot find symbol
+    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+                                                                      ^
+  symbol:   class Block
+  location: class AmethystLampBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:23: error: cannot find symbol
+    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+                                                                             ^
+  symbol:   class BlockState
+  location: class AmethystLampBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:27: error: cannot find symbol
+    public BlockState getStateForPlacement(BlockPlaceContext ctx) {
+                                           ^
+  symbol:   class BlockPlaceContext
+  location: class AmethystLampBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:27: error: cannot find symbol
+    public BlockState getStateForPlacement(BlockPlaceContext ctx) {
+           ^
+  symbol:   class BlockState
+  location: class AmethystLampBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:31: error: cannot find symbol
+    protected void neighborChanged(BlockState state, Level world, BlockPos pos, Block sourceBlock, @Nullable Orientation wireOrientation, boolean notify) {
+                                   ^
+  symbol:   class BlockState
+  location: class AmethystLampBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:31: error: cannot find symbol
+    protected void neighborChanged(BlockState state, Level world, BlockPos pos, Block sourceBlock, @Nullable Orientation wireOrientation, boolean notify) {
+                                                     ^
+  symbol:   class Level
+  location: class AmethystLampBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:31: error: cannot find symbol
+    protected void neighborChanged(BlockState state, Level world, BlockPos pos, Block sourceBlock, @Nullable Orientation wireOrientation, boolean notify) {
+                                                                  ^
+  symbol:   class BlockPos
+  location: class AmethystLampBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:31: error: cannot find symbol
+    protected void neighborChanged(BlockState state, Level world, BlockPos pos, Block sourceBlock, @Nullable Orientation wireOrientation, boolean notify) {
+                                                                                ^
+  symbol:   class Block
+  location: class AmethystLampBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:31: error: cannot find symbol
+    protected void neighborChanged(BlockState state, Level world, BlockPos pos, Block sourceBlock, @Nullable Orientation wireOrientation, boolean notify) {
+                                                                                                             ^
+  symbol:   class Orientation
+  location: class AmethystLampBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:40: error: cannot find symbol
+    protected boolean hasAnalogOutputSignal(BlockState state) {
+                                            ^
+  symbol:   class BlockState
+  location: class AmethystLampBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:44: error: cannot find symbol
+    public int getAnalogOutputSignal(BlockState state, Level world, BlockPos pos, Direction direction) {
+                                     ^
+  symbol:   class BlockState
+  location: class AmethystLampBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:44: error: cannot find symbol
+    public int getAnalogOutputSignal(BlockState state, Level world, BlockPos pos, Direction direction) {
+                                                       ^
+  symbol:   class Level
+  location: class AmethystLampBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:44: error: cannot find symbol
+    public int getAnalogOutputSignal(BlockState state, Level world, BlockPos pos, Direction direction) {
+                                                                    ^
+  symbol:   class BlockPos
+  location: class AmethystLampBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:44: error: cannot find symbol
+    public int getAnalogOutputSignal(BlockState state, Level world, BlockPos pos, Direction direction) {
+                                                                                  ^
+  symbol:   class Direction
+  location: class AmethystLampBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:4: error: cannot access SoundEvents
+import net.minecraft.sounds.SoundEvents;
+                           ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/sounds/SoundEvents.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:5: error: cannot access SoundSource
+import net.minecraft.sounds.SoundSource;
+                           ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/sounds/SoundSource.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:6: error: cannot access Projectile
+import net.minecraft.world.entity.projectile.Projectile;
+                                            ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/entity/projectile/Projectile.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:8: error: cannot access RotatedPillarBlock
+import net.minecraft.world.level.block.RotatedPillarBlock;
+                                      ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/block/RotatedPillarBlock.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:10: error: cannot access BlockHitResult
+import net.minecraft.world.phys.BlockHitResult;
+                               ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/phys/BlockHitResult.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:12: error: cannot find symbol
+public class AmethystPillarBlock extends RotatedPillarBlock {
+                                         ^
+  symbol: class RotatedPillarBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:13: error: cannot find symbol
+    public AmethystPillarBlock(Properties properties) {
+                               ^
+  symbol:   class Properties
+  location: class AmethystPillarBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:17: error: cannot find symbol
+    public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                ^
+  symbol:   class Level
+  location: class AmethystPillarBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:17: error: cannot find symbol
+    public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                             ^
+  symbol:   class BlockState
+  location: class AmethystPillarBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:17: error: cannot find symbol
+    public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                                               ^
+  symbol:   class BlockHitResult
+  location: class AmethystPillarBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:17: error: cannot find symbol
+    public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                                                                         ^
+  symbol:   class Projectile
+  location: class AmethystPillarBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystSlabBlock.java:8: error: cannot access SlabBlock
+import net.minecraft.world.level.block.SlabBlock;
+                                      ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/block/SlabBlock.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystSlabBlock.java:12: error: cannot find symbol
+public class AmethystSlabBlock extends SlabBlock {
+                                       ^
+  symbol: class SlabBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystSlabBlock.java:13: error: cannot find symbol
+    public AmethystSlabBlock(Properties properties) {
+                             ^
+  symbol:   class Properties
+  location: class AmethystSlabBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystSlabBlock.java:17: error: cannot find symbol
+    public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                ^
+  symbol:   class Level
+  location: class AmethystSlabBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystSlabBlock.java:17: error: cannot find symbol
+    public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                             ^
+  symbol:   class BlockState
+  location: class AmethystSlabBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystSlabBlock.java:17: error: cannot find symbol
+    public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                                               ^
+  symbol:   class BlockHitResult
+  location: class AmethystSlabBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystSlabBlock.java:17: error: cannot find symbol
+    public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                                                                         ^
+  symbol:   class Projectile
+  location: class AmethystSlabBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystStairsBlock.java:8: error: cannot access StairBlock
+import net.minecraft.world.level.block.StairBlock;
+                                      ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/block/StairBlock.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystStairsBlock.java:12: error: cannot find symbol
+public class AmethystStairsBlock extends StairBlock {
+                                         ^
+  symbol: class StairBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystStairsBlock.java:13: error: cannot find symbol
+    public AmethystStairsBlock(BlockState state, Properties properties) {
+                               ^
+  symbol:   class BlockState
+  location: class AmethystStairsBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystStairsBlock.java:13: error: cannot find symbol
+    public AmethystStairsBlock(BlockState state, Properties properties) {
+                                                 ^
+  symbol:   class Properties
+  location: class AmethystStairsBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystStairsBlock.java:17: error: cannot find symbol
+    public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                ^
+  symbol:   class Level
+  location: class AmethystStairsBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystStairsBlock.java:17: error: cannot find symbol
+    public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                             ^
+  symbol:   class BlockState
+  location: class AmethystStairsBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystStairsBlock.java:17: error: cannot find symbol
+    public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                                               ^
+  symbol:   class BlockHitResult
+  location: class AmethystStairsBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystStairsBlock.java:17: error: cannot find symbol
+    public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                                                                         ^
+  symbol:   class Projectile
+  location: class AmethystStairsBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystWallBlock.java:8: error: cannot access WallBlock
+import net.minecraft.world.level.block.WallBlock;
+                                      ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/block/WallBlock.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystWallBlock.java:12: error: cannot find symbol
+public class AmethystWallBlock extends WallBlock {
+                                       ^
+  symbol: class WallBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystWallBlock.java:13: error: cannot find symbol
+    public AmethystWallBlock(Properties properties) {
+                             ^
+  symbol:   class Properties
+  location: class AmethystWallBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystWallBlock.java:17: error: cannot find symbol
+    public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                ^
+  symbol:   class Level
+  location: class AmethystWallBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystWallBlock.java:17: error: cannot find symbol
+    public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                             ^
+  symbol:   class BlockState
+  location: class AmethystWallBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystWallBlock.java:17: error: cannot find symbol
+    public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                                               ^
+  symbol:   class BlockHitResult
+  location: class AmethystWallBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystWallBlock.java:17: error: cannot find symbol
+    public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                                                                         ^
+  symbol:   class Projectile
+  location: class AmethystWallBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:6: error: cannot access ServerLevel
+import net.minecraft.server.level.ServerLevel;
+                                 ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/server/level/ServerLevel.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:7: error: cannot access MobEffectInstance
+import net.minecraft.world.effect.MobEffectInstance;
+                                 ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/effect/MobEffectInstance.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:8: error: cannot access Entity
+import net.minecraft.world.entity.Entity;
+                                 ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/entity/Entity.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:9: error: cannot access LivingEntity
+import net.minecraft.world.entity.LivingEntity;
+                                 ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/entity/LivingEntity.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:14: error: cannot find symbol
+public class AsphaltBlock extends Block {
+                                  ^
+  symbol: class Block
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:16: error: cannot find symbol
+    public AsphaltBlock(Properties properties) {
+                        ^
+  symbol:   class Properties
+  location: class AsphaltBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:20: error: cannot find symbol
+    public static void applySprintEffect(Level world, Entity entity) {
+                                         ^
+  symbol:   class Level
+  location: class AsphaltBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:20: error: cannot find symbol
+    public static void applySprintEffect(Level world, Entity entity) {
+                                                      ^
+  symbol:   class Entity
+  location: class AsphaltBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:29: error: cannot find symbol
+    public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                       ^
+  symbol:   class Level
+  location: class AsphaltBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:29: error: cannot find symbol
+    public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                    ^
+  symbol:   class BlockPos
+  location: class AsphaltBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:29: error: cannot find symbol
+    public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                                  ^
+  symbol:   class BlockState
+  location: class AsphaltBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:29: error: cannot find symbol
+    public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                                                    ^
+  symbol:   class Entity
+  location: class AsphaltBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltSlab.java:9: error: cannot find symbol
+public class AsphaltSlab extends SlabBlock {
+                                 ^
+  symbol: class SlabBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltSlab.java:11: error: cannot find symbol
+    public AsphaltSlab(Properties properties) {
+                       ^
+  symbol:   class Properties
+  location: class AsphaltSlab
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltSlab.java:16: error: cannot find symbol
+    public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                       ^
+  symbol:   class Level
+  location: class AsphaltSlab
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltSlab.java:16: error: cannot find symbol
+    public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                    ^
+  symbol:   class BlockPos
+  location: class AsphaltSlab
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltSlab.java:16: error: cannot find symbol
+    public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                                  ^
+  symbol:   class BlockState
+  location: class AsphaltSlab
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltSlab.java:16: error: cannot find symbol
+    public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                                                    ^
+  symbol:   class Entity
+  location: class AsphaltSlab
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltStairs.java:10: error: cannot find symbol
+public class AsphaltStairs extends StairBlock {
+                                   ^
+  symbol: class StairBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltStairs.java:12: error: cannot find symbol
+    public AsphaltStairs(BlockState baseBlockState, Properties properties) {
+                         ^
+  symbol:   class BlockState
+  location: class AsphaltStairs
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltStairs.java:12: error: cannot find symbol
+    public AsphaltStairs(BlockState baseBlockState, Properties properties) {
+                                                    ^
+  symbol:   class Properties
+  location: class AsphaltStairs
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltStairs.java:17: error: cannot find symbol
+    public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                       ^
+  symbol:   class Level
+  location: class AsphaltStairs
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltStairs.java:17: error: cannot find symbol
+    public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                    ^
+  symbol:   class BlockPos
+  location: class AsphaltStairs
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltStairs.java:17: error: cannot find symbol
+    public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                                  ^
+  symbol:   class BlockState
+  location: class AsphaltStairs
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltStairs.java:17: error: cannot find symbol
+    public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                                                    ^
+  symbol:   class Entity
+  location: class AsphaltStairs
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\FullFacingBlock.java:6: error: cannot access DirectionalBlock
+import net.minecraft.world.level.block.DirectionalBlock;
+                                      ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/block/DirectionalBlock.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\FullFacingBlock.java:10: error: cannot find symbol
+public class FullFacingBlock extends DirectionalBlock {
+                                     ^
+  symbol: class DirectionalBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\RainbowAsphalt.java:11: error: cannot find symbol
+    public RainbowAsphalt(Properties properties) {
+                          ^
+  symbol:   class Properties
+  location: class RainbowAsphalt
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\RainbowAsphalt.java:16: error: cannot find symbol
+    public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                       ^
+  symbol:   class Level
+  location: class RainbowAsphalt
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\RainbowAsphalt.java:16: error: cannot find symbol
+    public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                    ^
+  symbol:   class BlockPos
+  location: class RainbowAsphalt
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\RainbowAsphalt.java:16: error: cannot find symbol
+    public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                                  ^
+  symbol:   class BlockState
+  location: class RainbowAsphalt
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\RainbowAsphalt.java:16: error: cannot find symbol
+    public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                                                    ^
+  symbol:   class Entity
+  location: class RainbowAsphalt
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\FullFacingBlock.java:15: error: cannot find symbol
+    public FullFacingBlock(Properties properties) {
+                           ^
+  symbol:   class Properties
+  location: class FullFacingBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\FullFacingBlock.java:23: error: package StateDefinition does not exist
+    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+                                                             ^
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\FullFacingBlock.java:23: error: cannot find symbol
+    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+                                                                      ^
+  symbol:   class Block
+  location: class FullFacingBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\FullFacingBlock.java:23: error: cannot find symbol
+    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+                                                                             ^
+  symbol:   class BlockState
+  location: class FullFacingBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\FullFacingBlock.java:27: error: cannot find symbol
+    public BlockState getStateForPlacement(BlockPlaceContext ctx) {
+                                           ^
+  symbol:   class BlockPlaceContext
+  location: class FullFacingBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\FullFacingBlock.java:27: error: cannot find symbol
+    public BlockState getStateForPlacement(BlockPlaceContext ctx) {
+           ^
+  symbol:   class BlockState
+  location: class FullFacingBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\Barrier.java:7: error: cannot access BlockTags
+import net.minecraft.tags.BlockTags;
+                         ^
+  bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/tags/BlockTags.class)
+    class file has wrong version 69.0, should be 65.0
+    Please remove or make sure it appears in the correct subdirectory of the classpath.
+100 errors
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:3: error: cannot access BlockPos
+  import net.minecraft.core.BlockPos;
+                           ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/core/BlockPos.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:4: error: cannot access Direction
+  import net.minecraft.core.Direction;
+                           ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/core/Direction.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:5: error: cannot access BlockPlaceContext
+  import net.minecraft.world.item.context.BlockPlaceContext;
+                                         ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/item/context/BlockPlaceContext.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:6: error: cannot access Level
+  import net.minecraft.world.level.Level;
+                                  ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/Level.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:7: error: cannot access Block
+  import net.minecraft.world.level.block.Block;
+                                        ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/block/Block.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:8: error: cannot access BlockState
+  import net.minecraft.world.level.block.state.BlockState;
+                                              ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/block/state/BlockState.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:9: error: cannot access StateDefinition
+  import net.minecraft.world.level.block.state.StateDefinition;
+                                              ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/block/state/StateDefinition.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:10: error: cannot access BlockStateProperties
+  import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+                                                         ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/block/state/properties/BlockStateProperties.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:11: error: cannot access IntegerProperty
+  import net.minecraft.world.level.block.state.properties.IntegerProperty;
+                                                         ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/block/state/properties/IntegerProperty.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:12: error: cannot access Orientation
+  import net.minecraft.world.level.redstone.Orientation;
+                                           ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/redstone/Orientation.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:4: error: cannot access SoundEvents
+  import net.minecraft.sounds.SoundEvents;
+                             ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/sounds/SoundEvents.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:5: error: cannot access SoundSource
+  import net.minecraft.sounds.SoundSource;
+                             ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/sounds/SoundSource.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:6: error: cannot access Projectile
+  import net.minecraft.world.entity.projectile.Projectile;
+                                              ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/entity/projectile/Projectile.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:8: error: cannot access RotatedPillarBlock
+  import net.minecraft.world.level.block.RotatedPillarBlock;
+                                        ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/block/RotatedPillarBlock.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:10: error: cannot access BlockHitResult
+  import net.minecraft.world.phys.BlockHitResult;
+                                 ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/phys/BlockHitResult.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystSlabBlock.java:8: error: cannot access SlabBlock
+  import net.minecraft.world.level.block.SlabBlock;
+                                        ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/block/SlabBlock.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystStairsBlock.java:8: error: cannot access StairBlock
+  import net.minecraft.world.level.block.StairBlock;
+                                        ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/block/StairBlock.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystWallBlock.java:8: error: cannot access WallBlock
+  import net.minecraft.world.level.block.WallBlock;
+                                        ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/block/WallBlock.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:6: error: cannot access ServerLevel
+  import net.minecraft.server.level.ServerLevel;
+                                   ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/server/level/ServerLevel.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:7: error: cannot access MobEffectInstance
+  import net.minecraft.world.effect.MobEffectInstance;
+                                   ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/effect/MobEffectInstance.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:8: error: cannot access Entity
+  import net.minecraft.world.entity.Entity;
+                                   ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/entity/Entity.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:9: error: cannot access LivingEntity
+  import net.minecraft.world.entity.LivingEntity;
+                                   ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/entity/LivingEntity.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\FullFacingBlock.java:6: error: cannot access DirectionalBlock
+  import net.minecraft.world.level.block.DirectionalBlock;
+                                        ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/world/level/block/DirectionalBlock.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\Barrier.java:7: error: cannot access BlockTags
+  import net.minecraft.tags.BlockTags;
+                           ^
+    bad class file: C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-merged-a26c9a9f3c\26.1.2\minecraft-merged-a26c9a9f3c-26.1.2.jar(/net/minecraft/tags/BlockTags.class)
+      class file has wrong version 69.0, should be 65.0
+      Please remove or make sure it appears in the correct subdirectory of the classpath.
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:16: error: cannot find symbol
+      public static final IntegerProperty POWER = BlockStateProperties.POWER;
+                          ^
+    symbol:   class IntegerProperty
+    location: class AmethystLampBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:18: error: cannot find symbol
+      public AmethystLampBlock(Properties properties) {
+                               ^
+    symbol:   class Properties
+    location: class AmethystLampBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:23: error: cannot find symbol
+      protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+                                                                        ^
+    symbol:   class Block
+    location: class AmethystLampBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:23: error: cannot find symbol
+      protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+                                                                               ^
+    symbol:   class BlockState
+    location: class AmethystLampBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:27: error: cannot find symbol
+      public BlockState getStateForPlacement(BlockPlaceContext ctx) {
+                                             ^
+    symbol:   class BlockPlaceContext
+    location: class AmethystLampBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:27: error: cannot find symbol
+      public BlockState getStateForPlacement(BlockPlaceContext ctx) {
+             ^
+    symbol:   class BlockState
+    location: class AmethystLampBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:31: error: cannot find symbol
+      protected void neighborChanged(BlockState state, Level world, BlockPos pos, Block sourceBlock, @Nullable Orientation wireOrientation, boolean notify) {
+                                     ^
+    symbol:   class BlockState
+    location: class AmethystLampBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:31: error: cannot find symbol
+      protected void neighborChanged(BlockState state, Level world, BlockPos pos, Block sourceBlock, @Nullable Orientation wireOrientation, boolean notify) {
+                                                       ^
+    symbol:   class Level
+    location: class AmethystLampBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:31: error: cannot find symbol
+      protected void neighborChanged(BlockState state, Level world, BlockPos pos, Block sourceBlock, @Nullable Orientation wireOrientation, boolean notify) {
+                                                                    ^
+    symbol:   class BlockPos
+    location: class AmethystLampBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:31: error: cannot find symbol
+      protected void neighborChanged(BlockState state, Level world, BlockPos pos, Block sourceBlock, @Nullable Orientation wireOrientation, boolean notify) {
+                                                                                  ^
+    symbol:   class Block
+    location: class AmethystLampBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:31: error: cannot find symbol
+      protected void neighborChanged(BlockState state, Level world, BlockPos pos, Block sourceBlock, @Nullable Orientation wireOrientation, boolean notify) {
+                                                                                                               ^
+    symbol:   class Orientation
+    location: class AmethystLampBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:40: error: cannot find symbol
+      protected boolean hasAnalogOutputSignal(BlockState state) {
+                                              ^
+    symbol:   class BlockState
+    location: class AmethystLampBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:44: error: cannot find symbol
+      public int getAnalogOutputSignal(BlockState state, Level world, BlockPos pos, Direction direction) {
+                                       ^
+    symbol:   class BlockState
+    location: class AmethystLampBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:44: error: cannot find symbol
+      public int getAnalogOutputSignal(BlockState state, Level world, BlockPos pos, Direction direction) {
+                                                         ^
+    symbol:   class Level
+    location: class AmethystLampBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:44: error: cannot find symbol
+      public int getAnalogOutputSignal(BlockState state, Level world, BlockPos pos, Direction direction) {
+                                                                      ^
+    symbol:   class BlockPos
+    location: class AmethystLampBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:44: error: cannot find symbol
+      public int getAnalogOutputSignal(BlockState state, Level world, BlockPos pos, Direction direction) {
+                                                                                    ^
+    symbol:   class Direction
+    location: class AmethystLampBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:13: error: cannot find symbol
+      public AmethystPillarBlock(Properties properties) {
+                                 ^
+    symbol:   class Properties
+    location: class AmethystPillarBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:17: error: cannot find symbol
+      public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                  ^
+    symbol:   class Level
+    location: class AmethystPillarBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:17: error: cannot find symbol
+      public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                               ^
+    symbol:   class BlockState
+    location: class AmethystPillarBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:17: error: cannot find symbol
+      public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                                                 ^
+    symbol:   class BlockHitResult
+    location: class AmethystPillarBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:17: error: cannot find symbol
+      public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                                                                           ^
+    symbol:   class Projectile
+    location: class AmethystPillarBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystSlabBlock.java:13: error: cannot find symbol
+      public AmethystSlabBlock(Properties properties) {
+                               ^
+    symbol:   class Properties
+    location: class AmethystSlabBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystSlabBlock.java:17: error: cannot find symbol
+      public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                  ^
+    symbol:   class Level
+    location: class AmethystSlabBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystSlabBlock.java:17: error: cannot find symbol
+      public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                               ^
+    symbol:   class BlockState
+    location: class AmethystSlabBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystSlabBlock.java:17: error: cannot find symbol
+      public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                                                 ^
+    symbol:   class BlockHitResult
+    location: class AmethystSlabBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystSlabBlock.java:17: error: cannot find symbol
+      public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                                                                           ^
+    symbol:   class Projectile
+    location: class AmethystSlabBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystStairsBlock.java:13: error: cannot find symbol
+      public AmethystStairsBlock(BlockState state, Properties properties) {
+                                 ^
+    symbol:   class BlockState
+    location: class AmethystStairsBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystStairsBlock.java:13: error: cannot find symbol
+      public AmethystStairsBlock(BlockState state, Properties properties) {
+                                                   ^
+    symbol:   class Properties
+    location: class AmethystStairsBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystStairsBlock.java:17: error: cannot find symbol
+      public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                  ^
+    symbol:   class Level
+    location: class AmethystStairsBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystStairsBlock.java:17: error: cannot find symbol
+      public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                               ^
+    symbol:   class BlockState
+    location: class AmethystStairsBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystStairsBlock.java:17: error: cannot find symbol
+      public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                                                 ^
+    symbol:   class BlockHitResult
+    location: class AmethystStairsBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystStairsBlock.java:17: error: cannot find symbol
+      public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                                                                           ^
+    symbol:   class Projectile
+    location: class AmethystStairsBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystWallBlock.java:13: error: cannot find symbol
+      public AmethystWallBlock(Properties properties) {
+                               ^
+    symbol:   class Properties
+    location: class AmethystWallBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystWallBlock.java:17: error: cannot find symbol
+      public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                  ^
+    symbol:   class Level
+    location: class AmethystWallBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystWallBlock.java:17: error: cannot find symbol
+      public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                               ^
+    symbol:   class BlockState
+    location: class AmethystWallBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystWallBlock.java:17: error: cannot find symbol
+      public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                                                 ^
+    symbol:   class BlockHitResult
+    location: class AmethystWallBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystWallBlock.java:17: error: cannot find symbol
+      public void onProjectileHit(Level level, BlockState state, BlockHitResult hitResult, Projectile projectile) {
+                                                                                           ^
+    symbol:   class Projectile
+    location: class AmethystWallBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:16: error: cannot find symbol
+      public AsphaltBlock(Properties properties) {
+                          ^
+    symbol:   class Properties
+    location: class AsphaltBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:20: error: cannot find symbol
+      public static void applySprintEffect(Level world, Entity entity) {
+                                           ^
+    symbol:   class Level
+    location: class AsphaltBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:20: error: cannot find symbol
+      public static void applySprintEffect(Level world, Entity entity) {
+                                                        ^
+    symbol:   class Entity
+    location: class AsphaltBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:29: error: cannot find symbol
+      public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                         ^
+    symbol:   class Level
+    location: class AsphaltBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:29: error: cannot find symbol
+      public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                      ^
+    symbol:   class BlockPos
+    location: class AsphaltBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:29: error: cannot find symbol
+      public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                                    ^
+    symbol:   class BlockState
+    location: class AsphaltBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:29: error: cannot find symbol
+      public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                                                      ^
+    symbol:   class Entity
+    location: class AsphaltBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltSlab.java:11: error: cannot find symbol
+      public AsphaltSlab(Properties properties) {
+                         ^
+    symbol:   class Properties
+    location: class AsphaltSlab
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltSlab.java:16: error: cannot find symbol
+      public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                         ^
+    symbol:   class Level
+    location: class AsphaltSlab
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltSlab.java:16: error: cannot find symbol
+      public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                      ^
+    symbol:   class BlockPos
+    location: class AsphaltSlab
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltSlab.java:16: error: cannot find symbol
+      public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                                    ^
+    symbol:   class BlockState
+    location: class AsphaltSlab
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltSlab.java:16: error: cannot find symbol
+      public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                                                      ^
+    symbol:   class Entity
+    location: class AsphaltSlab
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltStairs.java:12: error: cannot find symbol
+      public AsphaltStairs(BlockState baseBlockState, Properties properties) {
+                           ^
+    symbol:   class BlockState
+    location: class AsphaltStairs
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltStairs.java:12: error: cannot find symbol
+      public AsphaltStairs(BlockState baseBlockState, Properties properties) {
+                                                      ^
+    symbol:   class Properties
+    location: class AsphaltStairs
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltStairs.java:17: error: cannot find symbol
+      public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                         ^
+    symbol:   class Level
+    location: class AsphaltStairs
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltStairs.java:17: error: cannot find symbol
+      public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                      ^
+    symbol:   class BlockPos
+    location: class AsphaltStairs
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltStairs.java:17: error: cannot find symbol
+      public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                                    ^
+    symbol:   class BlockState
+    location: class AsphaltStairs
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltStairs.java:17: error: cannot find symbol
+      public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                                                      ^
+    symbol:   class Entity
+    location: class AsphaltStairs
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\RainbowAsphalt.java:11: error: cannot find symbol
+      public RainbowAsphalt(Properties properties) {
+                            ^
+    symbol:   class Properties
+    location: class RainbowAsphalt
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\RainbowAsphalt.java:16: error: cannot find symbol
+      public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                         ^
+    symbol:   class Level
+    location: class RainbowAsphalt
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\RainbowAsphalt.java:16: error: cannot find symbol
+      public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                      ^
+    symbol:   class BlockPos
+    location: class RainbowAsphalt
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\RainbowAsphalt.java:16: error: cannot find symbol
+      public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                                    ^
+    symbol:   class BlockState
+    location: class RainbowAsphalt
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\RainbowAsphalt.java:16: error: cannot find symbol
+      public void stepOn(Level world, BlockPos pos, BlockState state, Entity entity) {
+                                                                      ^
+    symbol:   class Entity
+    location: class RainbowAsphalt
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\FullFacingBlock.java:15: error: cannot find symbol
+      public FullFacingBlock(Properties properties) {
+                             ^
+    symbol:   class Properties
+    location: class FullFacingBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\FullFacingBlock.java:23: error: cannot find symbol
+      protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+                                                                        ^
+    symbol:   class Block
+    location: class FullFacingBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\FullFacingBlock.java:23: error: cannot find symbol
+      protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+                                                                               ^
+    symbol:   class BlockState
+    location: class FullFacingBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\FullFacingBlock.java:27: error: cannot find symbol
+      public BlockState getStateForPlacement(BlockPlaceContext ctx) {
+                                             ^
+    symbol:   class BlockPlaceContext
+    location: class FullFacingBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\FullFacingBlock.java:27: error: cannot find symbol
+      public BlockState getStateForPlacement(BlockPlaceContext ctx) {
+             ^
+    symbol:   class BlockState
+    location: class FullFacingBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:15: error: cannot find symbol
+  public class AmethystLampBlock extends Block {
+                                         ^
+    symbol: class Block
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystPillarBlock.java:12: error: cannot find symbol
+  public class AmethystPillarBlock extends RotatedPillarBlock {
+                                           ^
+    symbol: class RotatedPillarBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystSlabBlock.java:12: error: cannot find symbol
+  public class AmethystSlabBlock extends SlabBlock {
+                                         ^
+    symbol: class SlabBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystStairsBlock.java:12: error: cannot find symbol
+  public class AmethystStairsBlock extends StairBlock {
+                                           ^
+    symbol: class StairBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystWallBlock.java:12: error: cannot find symbol
+  public class AmethystWallBlock extends WallBlock {
+                                         ^
+    symbol: class WallBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:14: error: cannot find symbol
+  public class AsphaltBlock extends Block {
+                                    ^
+    symbol: class Block
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltSlab.java:9: error: cannot find symbol
+  public class AsphaltSlab extends SlabBlock {
+                                   ^
+    symbol: class SlabBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltStairs.java:10: error: cannot find symbol
+  public class AsphaltStairs extends StairBlock {
+                                     ^
+    symbol: class StairBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\FullFacingBlock.java:10: error: cannot find symbol
+  public class FullFacingBlock extends DirectionalBlock {
+                                       ^
+    symbol: class DirectionalBlock
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:23: error: package StateDefinition does not exist
+      protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+                                                               ^
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\FullFacingBlock.java:23: error: package StateDefinition does not exist
+      protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+                                                               ^
+  100 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 3s

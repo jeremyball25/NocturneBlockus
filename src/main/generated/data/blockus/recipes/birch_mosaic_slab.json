@@ -1,0 +1,16 @@
+﻿{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "building",
+    "key":  {
+                "#":  {
+                          "item":  "blockus:birch_mosaic"
+                      }
+            },
+    "pattern":  [
+                    "###"
+                ],
+    "result":  {
+                   "count":  6,
+                   "item":  "blockus:birch_mosaic_slab"
+               }
+}

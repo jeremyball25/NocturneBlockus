@@ -1,0 +1,19 @@
+﻿{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "building",
+    "key":  {
+                "#":  {
+                          "item":  "minecraft:copper_torch"
+                      },
+                "X":  {
+                          "item":  "minecraft:carved_pumpkin"
+                      }
+            },
+    "pattern":  [
+                    "X",
+                    "#"
+                ],
+    "result":  {
+                   "item":  "blockus:copper_jack_o_lantern"
+               }
+}

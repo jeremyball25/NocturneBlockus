@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  {
+                       "item":  "blockus:polished_sculk"
+                   },
+    "result":  "blockus:polished_sculk_wall",
+    "count":  1
+}

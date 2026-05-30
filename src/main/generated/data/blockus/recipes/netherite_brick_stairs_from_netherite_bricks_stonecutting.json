@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  {
+                       "item":  "blockus:netherite_bricks"
+                   },
+    "result":  "blockus:netherite_brick_stairs",
+    "count":  1
+}

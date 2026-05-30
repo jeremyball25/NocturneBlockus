@@ -1,0 +1,80 @@
+buildscript {
+  repositories {
+    maven {
+      name = 'Fabric'
+      url = 'https://maven.fabricmc.net/'
+    }
+  }
+  dependencies {
+    classpath "net.fabricmc:fabric-loom:1.6.12"
+  }
+}
+
+plugins {
+  id 'maven-publish'
+}
+
+apply plugin: 'fabric-loom'
+
+sourceSets {
+  main {
+    resources {
+      srcDir 'src/main/generated'
+    }
+  }
+}
+
+version = "${mod_version}+${minecraft_version}"
+group = project.maven_group
+
+base {
+  archivesName = project.archives_base_name
+}
+
+repositories {
+  maven { url 'https://maven.terraformersmc.com/' }
+}
+
+dependencies {
+  // To change the versions see the gradle.properties file
+  minecraft "com.mojang:minecraft:${project.minecraft_version}"
+  mappings loom.officialMojangMappings()
+
+  modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+
+  // Fabric API. This is technically optional, but you probably want it anyway.
+  modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+  // Terraform
+//  implementation "com.terraformersmc.terraform-api:terraform-wood-api-v1:${project.terraform_version}"
+//  include "com.terraformersmc.terraform-api:terraform-wood-api-v1:${project.terraform_version}"
+
+}
+
+processResources {
+  inputs.property "version", project.version
+
+  filesMatching("fabric.mod.json") {
+    expand "version": inputs.properties.version
+  }
+}
+
+tasks.withType(JavaCompile).configureEach {
+  it.options.release = 17
+}
+
+java {
+  sourceCompatibility = JavaVersion.VERSION_17
+  targetCompatibility = JavaVersion.VERSION_17
+}
+
+jar {
+  inputs.property "archivesName", project.base.archivesName
+
+  from("LICENSE") {
+    rename { "${it}_${inputs.properties.archivesName}" }
+  }
+}
+
+
+

@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  {
+                       "item":  "blockus:polished_blackstone_tiles"
+                   },
+    "result":  "blockus:polished_blackstone_tile_slab",
+    "count":  2
+}

@@ -1,0 +1,387 @@
+
+> Configure project :
+Fabric Loom: 1.6.12
+Not publishing sources jar as it was not found. Use java.withSourcesJar() to fix.
+
+> Task :compileJava FAILED
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\amethyst\AmethystLampBlock.java:38: error: hasAnalogOutputSignal(BlockState) in AmethystLampBlock cannot override hasAnalogOutputSignal(BlockState) in BlockBehaviour
+    protected boolean hasAnalogOutputSignal(BlockState state) {
+                      ^
+  attempting to assign weaker access privileges; was public
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:22: error: cannot find symbol
+            if (serverWorld.getGameRules().get(BlockusGamerules.ENABLE_ASPHALT_SPRINT)) {
+                                          ^
+  symbol:   method get(Key<BooleanValue>)
+  location: class GameRules
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltBlock.java:23: error: incompatible types: Holder<MobEffect> cannot be converted to MobEffect
+                ((LivingEntity) entity).addEffect(new MobEffectInstance(BlockusEffects.ASPHALT_SPRINT, 5, 0, true, false, true));
+                                                                                      ^
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\FullFacingBlock.java:12: error: cannot find symbol
+    public static final MapCodec<FullFacingBlock> CODEC = simpleCodec(FullFacingBlock::new);
+                                                          ^
+  symbol:   method simpleCodec(FullFacing[...]::new)
+  location: class FullFacingBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\ChocolateTabletBlock.java:22: error: cannot find symbol
+    public static final MapCodec<ChocolateTabletBlock> CODEC = simpleCodec(ChocolateTabletBlock::new);
+                                                               ^
+  symbol:   method simpleCodec(ChocolateT[...]::new)
+  location: class ChocolateTabletBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\CookieBlock.java:59: error: cannot find symbol
+            world.playSound(null, pos, SoundEvents.GENERIC_EAT.value(), SoundSource.PLAYERS);
+                                                              ^
+  symbol:   method value()
+  location: variable GENERIC_EAT of type SoundEvent
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\LargeFlowerPotBlock.java:34: error: cannot find symbol
+    public static final MapCodec<LargeFlowerPotBlock> CODEC = RecordCodecBuilder.mapCodec((instance) -> instance.group(BuiltInRegistries.BLOCK.byNameCodec().fieldOf("potted").forGetter((block) -> block.content), propertiesCodec()).apply(instance, LargeFlowerPotBlock::new));
+                                                                                                                                                                                                         ^
+  symbol:   variable content
+  location: variable block of type Object
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\LargeFlowerPotBlock.java:34: error: cannot find symbol
+    public static final MapCodec<LargeFlowerPotBlock> CODEC = RecordCodecBuilder.mapCodec((instance) -> instance.group(BuiltInRegistries.BLOCK.byNameCodec().fieldOf("potted").forGetter((block) -> block.content), propertiesCodec()).apply(instance, LargeFlowerPotBlock::new));
+                                                                                                                                                                                                                    ^
+  symbol:   method propertiesCodec()
+  location: class LargeFlowerPotBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\LargeFlowerPotBlock.java:49: error: getShape(BlockState,BlockGetter,BlockPos,CollisionContext) in LargeFlowerPotBlock cannot override getShape(BlockState,BlockGetter,BlockPos,CollisionContext) in BlockBehaviour
+    protected VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
+                         ^
+  attempting to assign weaker access privileges; was public
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\LargeFlowerPotBlock.java:64: error: cannot find symbol
+            return InteractionResult.TRY_WITH_EMPTY_HAND;
+                                    ^
+  symbol:   variable TRY_WITH_EMPTY_HAND
+  location: class InteractionResult
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\LargeFlowerPotBlock.java:71: error: cannot find symbol
+            stack.consume(1, player);
+                 ^
+  symbol:   method consume(int,Player)
+  location: variable stack of type ItemStack
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\LargeFlowerPotBlock.java:85: error: cannot find symbol
+            world.setBlock(pos, BlockusBlocks.LARGE_FLOWER_POT.defaultBlockState(), 3);
+                                             ^
+  symbol:   variable LARGE_FLOWER_POT
+  location: class BlockusBlocks
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\LargeFlowerPotBlock.java:92: error: method getCloneItemStack in class Block cannot be applied to given types;
+        return this.isEmpty() ? super.getCloneItemStack(world, pos, state, includeData) : new ItemStack(this.content);
+                                     ^
+  required: BlockGetter,BlockPos,BlockState
+  found:    LevelReader,BlockPos,BlockState,boolean
+  reason: actual and formal argument lists differ in length
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\NetherStarBlock.java:25: error: cannot find symbol
+            ((LivingEntity) entity).addEffect(new MobEffectInstance(MobEffects.STRENGTH, 80, 2, true, false, true));
+                                                                              ^
+  symbol:   variable STRENGTH
+  location: class MobEffects
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\ObsidianPressurePlateBlock.java:17: error: cannot find symbol
+    public static final MapCodec<ObsidianPressurePlateBlock> CODEC = simpleCodec(ObsidianPressurePlateBlock::new);
+                                                                     ^
+  symbol:   method simpleCodec(ObsidianPr[...]::new)
+  location: class ObsidianPressurePlateBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\OrientableBlockBase.java:11: error: cannot find symbol
+    public static final MapCodec<OrientableBlockBase> CODEC = simpleCodec(OrientableBlockBase::new);
+                                                              ^
+  symbol:   method simpleCodec(Orientable[...]::new)
+  location: class OrientableBlockBase
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\PostBlock.java:62: error: getShape(BlockState,BlockGetter,BlockPos,CollisionContext) in PostBlock cannot override getShape(BlockState,BlockGetter,BlockPos,CollisionContext) in BlockBehaviour
+    protected VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
+                         ^
+  attempting to assign weaker access privileges; was public
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\PostBlock.java:136: error: getFluidState(BlockState) in PostBlock cannot override getFluidState(BlockState) in BlockBehaviour
+    protected FluidState getFluidState(BlockState state) {
+                         ^
+  attempting to assign weaker access privileges; was public
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\SimpleFallingBlock.java:10: error: cannot find symbol
+    public static final MapCodec<SimpleFallingBlock> CODEC = simpleCodec(SimpleFallingBlock::new);
+                                                             ^
+  symbol:   method simpleCodec(SimpleFall[...]::new)
+  location: class SimpleFallingBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\SmallHedgeBlock.java:22: error: cannot find symbol
+    public static final MapCodec<SmallHedgeBlock> CODEC = simpleCodec(SmallHedgeBlock::new);
+                                                          ^
+  symbol:   method simpleCodec(SmallHedge[...]::new)
+  location: class SmallHedgeBlock
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\WeatheringCopperWallBlock.java:19: error: randomTick(BlockState,ServerLevel,BlockPos,RandomSource) in WeatheringCopperWallBlock cannot override randomTick(BlockState,ServerLevel,BlockPos,RandomSource) in BlockBehaviour
+    protected void randomTick(BlockState state, ServerLevel world, BlockPos pos, RandomSource random) {
+                   ^
+  attempting to assign weaker access privileges; was public
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\WeatheringCopperWallBlock.java:20: error: cannot find symbol
+        this.changeOverTime(state, world, pos, random);
+            ^
+  symbol: method changeOverTime(BlockState,ServerLevel,BlockPos,RandomSource)
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\blocks\base\WeatheringCopperWallBlock.java:23: error: isRandomlyTicking(BlockState) in WeatheringCopperWallBlock cannot override isRandomlyTicking(BlockState) in Block
+    protected boolean isRandomlyTicking(BlockState state) {
+                      ^
+  attempting to assign weaker access privileges; was public
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\BlockFactory.java:39: error: cannot find symbol
+        return BlockBehaviour.Properties.ofFullCopy(base);
+                                        ^
+  symbol:   method ofFullCopy(Block)
+  location: class Properties
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\BlockFactory.java:67: error: cannot find symbol
+        return copy(base).properties(properties.apply(BlockBehaviour.Properties.ofFullCopy(base)));
+                                                                               ^
+  symbol:   method ofFullCopy(Block)
+  location: class Properties
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\BlockFactory.java:161: error: cannot find symbol
+        return create().mapColor(base.defaultMapColor()).strength(0.5f).instrument(base.defaultBlockState().instrument()).noCollision().pushReaction(PushReaction.DESTROY);
+                                                                                                                         ^
+  symbol:   method noCollision()
+  location: class Properties
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\BlockFactory.java:165: error: constructor PressurePlateBlock in class PressurePlateBlock cannot be applied to given types;
+        return of(pressurePlateButtonProperties(base).forceSolidOn()).factory(properties -> new PressurePlateBlock(blockSetType, properties)).register(replaceId(baseId) + "_pressure_plate");
+                                                                                            ^
+  required: Sensitivity,Properties,BlockSetType
+  found:    BlockSetType,Properties
+  reason: actual and formal argument lists differ in length
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\BlockFactory.java:177: error: constructor ButtonBlock in class ButtonBlock cannot be applied to given types;
+        return of(pressurePlateButtonProperties(base)).factory(properties -> new ButtonBlock(blockSetType, pressTicks, properties)).register(replaceId(baseId) + "_button");
+                                                                             ^
+  required: Properties,BlockSetType,int,boolean
+  found:    BlockSetType,int,Properties
+  reason: actual and formal argument lists differ in length
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\BlockFactory.java:211: error: incompatible types: BlockSetType cannot be converted to Properties
+        return of(doorTrapdoorBlockProperties(hardness, resistance, sound, color, NoteBlockInstrument.BASS).ignitedByLava()).factory(properties -> new DoorBlock(blockSetType, properties)).register(id);
+                                                                                                                                                                 ^
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\BlockFactory.java:215: error: incompatible types: BlockSetType cannot be converted to Properties
+        return of(doorTrapdoorBlockProperties(hardness, resistance, sound, color, NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()).factory(properties -> new DoorBlock(blockSetType, properties)).register(id);
+                                                                                                                                                                                   ^
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\BlockFactory.java:219: error: incompatible types: BlockSetType cannot be converted to Properties
+        return of(doorTrapdoorBlockProperties(hardness, resistance, sound, color, NoteBlockInstrument.BASS).ignitedByLava()).factory(properties -> new TrapDoorBlock(blockSetType, properties)).register(id);
+                                                                                                                                                                     ^
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\BlockFactory.java:223: error: incompatible types: BlockSetType cannot be converted to Properties
+        return of(doorTrapdoorBlockProperties(hardness, resistance, sound, color, NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()).factory(properties -> new TrapDoorBlock(blockSetType, properties)).register(id);
+                                                                                                                                                                                       ^
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\content\BlockusBlocks.java:22: error: cannot find symbol
+    public static final BSSWBundle MOSSY_TUFF_BRICKS = BSSWBundle.of("mossy_tuff_bricks", Blocks.TUFF_BRICKS).register();
+                                                                                                ^
+  symbol:   variable TUFF_BRICKS
+  location: class Blocks
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\content\BlockusBlocks.java:23: error: cannot find symbol
+    public static final BSSWBundle TUFF_TILES = BSSWBundle.of("tuff_tiles", Blocks.TUFF_BRICKS).register();
+                                                                                  ^
+  symbol:   variable TUFF_BRICKS
+  location: class Blocks
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\content\BlockusBlocks.java:24: error: cannot find symbol
+    public static final Block CRACKED_TUFF_BRICKS = registerCopy("cracked_tuff_bricks", Blocks.TUFF_BRICKS);
+                                                                                              ^
+  symbol:   variable TUFF_BRICKS
+  location: class Blocks
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\content\BlockusBlocks.java:25: error: cannot find symbol
+    public static final Block CARVED_TUFF_BRICKS = registerCopy("carved_tuff_bricks", Blocks.TUFF_BRICKS);
+                                                                                            ^
+  symbol:   variable TUFF_BRICKS
+  location: class Blocks
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\content\BlockusBlocks.java:26: error: cannot find symbol
+    public static final Block HERRINGBONE_TUFF_BRICKS = registerCopy("herringbone_tuff_bricks", Blocks.TUFF_BRICKS);
+                                                                                                      ^
+  symbol:   variable TUFF_BRICKS
+  location: class Blocks
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\content\BlockusBlocks.java:27: error: cannot find symbol
+    public static final Block TUFF_CIRCULAR_PAVING = registerCopy("tuff_circular_paving", OrientableBlockBase::new, Blocks.TUFF_BRICKS);
+                                                                                                                          ^
+  symbol:   variable TUFF_BRICKS
+  location: class Blocks
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\content\BlockusBlocks.java:28: error: cannot find symbol
+    public static final Block TUFF_PILLAR = pillar("tuff", Blocks.POLISHED_TUFF);
+                                                                 ^
+  symbol:   variable POLISHED_TUFF
+  location: class Blocks
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\BlockBuilder.java:43: error: cannot find symbol
+        this.properties = BlockBehaviour.Properties.ofFullCopy(block);
+                                                   ^
+  symbol:   method ofFullCopy(Block)
+  location: class Properties
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\BlockBuilder.java:101: error: unconditional patterns in instanceof are not supported in -source 17
+            if (BlockChecker.isNetherite(name) && itemProperties instanceof Item.Properties properties) {
+                                                                 ^
+  (use -source 21 or higher to enable unconditional patterns in instanceof)
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\itemgroups\BlockusItemGroups.java:20: error: cannot find symbol
+            .displayName(Component.literal("Blockus Trimmed"))
+            ^
+  symbol:   method displayName(MutableComponent)
+  location: class Builder
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\BlockusAliases.java:35: error: cannot find symbol
+        BuiltInRegistries.BLOCK.addAlias(Blockus.id(from), Blockus.id(to));
+                               ^
+  symbol:   method addAlias(ResourceLocation,ResourceLocation)
+  location: variable BLOCK of type DefaultedRegistry<Block>
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\BlockusAliases.java:36: error: cannot find symbol
+        BuiltInRegistries.ITEM.addAlias(Blockus.id(from), Blockus.id(to));
+                              ^
+  symbol:   method addAlias(ResourceLocation,ResourceLocation)
+  location: variable ITEM of type DefaultedRegistry<Item>
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\content\bundles\AsphaltBundle.java:67: error: cannot find symbol
+                Block stairs = BlockFactory.registerOf(type2 + "_stairs", s -> new AsphaltStairs(block.defaultBlockState(), s), BlockBehaviour.Properties.ofFullCopy(block));
+                                                                                                                                                         ^
+  symbol:   method ofFullCopy(Block)
+  location: class Properties
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\content\bundles\AsphaltBundle.java:68: error: cannot find symbol
+                Block slab = BlockFactory.registerOf(type2 + "_slab", AsphaltSlab::new, BlockBehaviour.Properties.ofFullCopy(block));
+                                                                                                                 ^
+  symbol:   method ofFullCopy(Block)
+  location: class Properties
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\WoodMaps.java:21: error: cannot find symbol
+    PALE_OAK("pale_oak", Blocks.PALE_OAK_PLANKS, Blocks.PALE_OAK_SLAB, Blocks.PALE_OAK_LOG, Blocks.STRIPPED_PALE_OAK_LOG, true),
+                               ^
+  symbol:   variable PALE_OAK_PLANKS
+  location: class Blocks
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\WoodMaps.java:21: error: cannot find symbol
+    PALE_OAK("pale_oak", Blocks.PALE_OAK_PLANKS, Blocks.PALE_OAK_SLAB, Blocks.PALE_OAK_LOG, Blocks.STRIPPED_PALE_OAK_LOG, true),
+                                                       ^
+  symbol:   variable PALE_OAK_SLAB
+  location: class Blocks
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\WoodMaps.java:21: error: cannot find symbol
+    PALE_OAK("pale_oak", Blocks.PALE_OAK_PLANKS, Blocks.PALE_OAK_SLAB, Blocks.PALE_OAK_LOG, Blocks.STRIPPED_PALE_OAK_LOG, true),
+                                                                             ^
+  symbol:   variable PALE_OAK_LOG
+  location: class Blocks
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\WoodMaps.java:21: error: cannot find symbol
+    PALE_OAK("pale_oak", Blocks.PALE_OAK_PLANKS, Blocks.PALE_OAK_SLAB, Blocks.PALE_OAK_LOG, Blocks.STRIPPED_PALE_OAK_LOG, true),
+                                                                                                  ^
+  symbol:   variable STRIPPED_PALE_OAK_LOG
+  location: class Blocks
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\WoodMaps.java:23: error: cannot find symbol
+    RAW_BAMBOO("raw_bamboo", BlockusBlocks.RAW_BAMBOO.planks(), BlockusBlocks.RAW_BAMBOO.slab(), null, null, true),
+                                          ^
+  symbol:   variable RAW_BAMBOO
+  location: class BlockusBlocks
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\WoodMaps.java:23: error: cannot find symbol
+    RAW_BAMBOO("raw_bamboo", BlockusBlocks.RAW_BAMBOO.planks(), BlockusBlocks.RAW_BAMBOO.slab(), null, null, true),
+                                                                             ^
+  symbol:   variable RAW_BAMBOO
+  location: class BlockusBlocks
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\WoodMaps.java:24: error: cannot find symbol
+    WHITE_OAK("white_oak", BlockusBlocks.WHITE_OAK.planks(), BlockusBlocks.WHITE_OAK.slab(), BlockusBlocks.WHITE_OAK_LOG, BlockusBlocks.STRIPPED_WHITE_OAK_LOG, true),
+                                                                                                          ^
+  symbol:   variable WHITE_OAK_LOG
+  location: class BlockusBlocks
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\WoodMaps.java:24: error: cannot find symbol
+    WHITE_OAK("white_oak", BlockusBlocks.WHITE_OAK.planks(), BlockusBlocks.WHITE_OAK.slab(), BlockusBlocks.WHITE_OAK_LOG, BlockusBlocks.STRIPPED_WHITE_OAK_LOG, true),
+                                                                                                                                       ^
+  symbol:   variable STRIPPED_WHITE_OAK_LOG
+  location: class BlockusBlocks
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\WoodMaps.java:24: error: cannot find symbol
+    WHITE_OAK("white_oak", BlockusBlocks.WHITE_OAK.planks(), BlockusBlocks.WHITE_OAK.slab(), BlockusBlocks.WHITE_OAK_LOG, BlockusBlocks.STRIPPED_WHITE_OAK_LOG, true),
+                                        ^
+  symbol:   variable WHITE_OAK
+  location: class BlockusBlocks
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\WoodMaps.java:24: error: cannot find symbol
+    WHITE_OAK("white_oak", BlockusBlocks.WHITE_OAK.planks(), BlockusBlocks.WHITE_OAK.slab(), BlockusBlocks.WHITE_OAK_LOG, BlockusBlocks.STRIPPED_WHITE_OAK_LOG, true),
+                                                                          ^
+  symbol:   variable WHITE_OAK
+  location: class BlockusBlocks
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\WoodMaps.java:27: error: cannot find symbol
+    CHARRED("charred", BlockusBlocks.CHARRED.planks(), BlockusBlocks.CHARRED.slab(), null, null, false);
+                                    ^
+  symbol:   variable CHARRED
+  location: class BlockusBlocks
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\WoodMaps.java:27: error: cannot find symbol
+    CHARRED("charred", BlockusBlocks.CHARRED.planks(), BlockusBlocks.CHARRED.slab(), null, null, false);
+                                                                    ^
+  symbol:   variable CHARRED
+  location: class BlockusBlocks
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\content\bundles\WoodBundle.java:51: error: cannot find symbol
+        BlockBehaviour.Properties properties = BlockBehaviour.Properties.of().overrideLootTable(block.getLootTable()).overrideDescription(block.getDescriptionId()).mapColor(color).forceSolidOn().instrument(NoteBlockInstrument.BASS).noCollision().strength(1.0F);
+                                                                             ^
+  symbol:   method overrideLootTable(ResourceLocation)
+  location: class Properties
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\content\bundles\WoodBundle.java:80: error: cannot find symbol
+            BlockBehaviour.Properties signProperties = BlockFactory.create().mapColor(color).noCollision().strength(1.0F);
+                                                                                            ^
+  symbol:   method noCollision()
+  location: class Properties
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\content\bundles\WoodBundle.java:81: error: cannot find symbol
+            BlockBehaviour.Properties shelfProperties = BlockFactory.create().mapColor(color).instrument(NoteBlockInstrument.BASS).sound(SoundType.SHELF).strength(2.0F, 3.0F);
+                                                                                                                                                  ^
+  symbol:   variable SHELF
+  location: class SoundType
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\content\bundles\WoodBundle.java:94: error: incompatible types: WoodType cannot be converted to Properties
+            Block fenceGate = BlockFactory.registerCopy(type + "_fence_gate", (properties) -> new FenceGateBlock(woodType, properties), base);
+                                                                                                                 ^
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\content\bundles\WoodBundle.java:95: error: incompatible types: BlockSetType cannot be converted to Properties
+            Block door = BlockFactory.registerOf(type + "_door", (properties) -> new DoorBlock(blockSetType, properties), doorTrapdoorProperties);
+                                                                                               ^
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\content\bundles\WoodBundle.java:96: error: incompatible types: BlockSetType cannot be converted to Properties
+            Block trapdoor = BlockFactory.registerOf(type + "_trapdoor", (properties) -> new TrapDoorBlock(blockSetType, properties), doorTrapdoorProperties);
+                                                                                                           ^
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\content\bundles\WoodBundle.java:99: error: cannot find symbol
+            Block shelf = BlockFactory.registerOf(type + "_shelf", ShelfBlock::new, shelfProperties);
+                                                                   ^
+  symbol:   class ShelfBlock
+  location: class Builder
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\content\bundles\WoodBundle.java:101: error: incompatible types: WoodType cannot be converted to Properties
+            Block standingSign = BlockFactory.registerNoItem(type + "_sign", (properties) -> new StandingSignBlock(woodType, properties), signProperties);
+                                                                                                                   ^
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\content\bundles\WoodBundle.java:102: error: incompatible types: WoodType cannot be converted to Properties
+            Block wallSign = BlockFactory.registerNoItem(type + "_wall_sign", (properties) -> new WallSignBlock(woodType, properties), WoodBundle.copyLootTable(standingSign, color, burnable));
+                                                                                                                ^
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\content\bundles\WoodBundle.java:103: error: incompatible types: Block cannot be converted to Properties
+            Item sign = BlockusItems.register(standingSign, (block, properties) -> new SignItem(block, wallSign, properties), new Item.Properties().stacksTo(16));
+                                                                                                ^
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\content\bundles\WoodBundle.java:105: error: incompatible types: WoodType cannot be converted to Properties
+            Block ceilingHangingSign = BlockFactory.registerNoItem(type + "_hanging_sign", (properties) -> new CeilingHangingSignBlock(woodType, properties), signProperties);
+                                                                                                                                       ^
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\registry\content\bundles\WoodBundle.java:106: error: incompatible types: WoodType cannot be converted to Properties
+            Block wallHangingSign = BlockFactory.registerNoItem(type + "_wall_hanging_sign", (properties) -> new WallHangingSignBlock(woodType, properties), WoodBundle.copyLootTable(ceilingHangingSign, color, burnable));
+                                                                                                                                      ^
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\helper\BlockMaps.java:62: error: cannot find symbol
+        return BuiltInRegistries.BLOCK.getValue(new ResourceLocation(color.name().toLowerCase() + suffix));
+                                      ^
+  symbol:   method getValue(ResourceLocation)
+  location: variable BLOCK of type DefaultedRegistry<Block>
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\screen\LegacyStonecutterMenu.java:76: error: method onCraftedBy in class ItemStack cannot be applied to given types;
+                carried.onCraftedBy(player, carried.getCount());
+                       ^
+  required: Level,Player,int
+  found:    Player,int
+  reason: actual and formal argument lists differ in length
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\screen\LegacyStonecutterMenu.java:76: error: incompatible types: Player cannot be converted to Level
+                carried.onCraftedBy(player, carried.getCount());
+                                    ^
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\screen\LegacyStonecutterMenu.java:93: error: cannot find symbol
+        this.addStandardInventorySlots(inventory, 8, 84);
+            ^
+  symbol: method addStandardInventorySlots(Inventory,int,int)
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\screen\LegacyStonecutterMenu.java:114: error: cannot find symbol
+        return stillValid(this.access, player, BlockusBlocks.LEGACY_STONECUTTER);
+                                                            ^
+  symbol:   variable LEGACY_STONECUTTER
+  location: class BlockusBlocks
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\utils\screen\LegacyStonecutterMenu.java:182: error: method onCraftedBy in class Item cannot be applied to given types;
+                item.onCraftedBy(stack, player);
+                    ^
+  required: ItemStack,Level,Player
+  found:    ItemStack,Player
+  reason: actual and formal argument lists differ in length
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\worldgen\foliage\BlockusFoliagePlacerType.java:15: error: incompatible types: MapCodec<P> cannot be converted to Codec
+        return Registry.register(BuiltInRegistries.FOLIAGE_PLACER_TYPE, Blockus.id(name), new FoliagePlacerType(codec));
+                                                                                                                ^
+  where P is a type-variable:
+    P extends FoliagePlacer declared in method <P>register(String,MapCodec<P>)
+C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\src\main\java\com\brand\blockus\worldgen\foliage\WhiteOakFoliagePlacer.java:14: error: WhiteOakFoliagePlacer is not abstract and does not override abstract method createFoliage(LevelSimulatedReader,FoliageSetter,RandomSource,TreeConfiguration,int,FoliageAttachment,int,int,int) in FoliagePlacer
+public class WhiteOakFoliagePlacer extends FoliagePlacer {
+       ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+78 errors
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --info option to get more log output.
+> Run with --scan to get full insights.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.8/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 2s
+1 actionable task: 1 executed

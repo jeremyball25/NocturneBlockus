@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  {
+                       "item":  "blockus:polished_viridite"
+                   },
+    "result":  "blockus:viridite_bricks",
+    "count":  1
+}

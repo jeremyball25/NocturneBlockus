@@ -1,0 +1,20 @@
+﻿{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "building",
+    "key":  {
+                "#":  {
+                          "item":  "minecraft:copper_nugget"
+                      },
+                "X":  {
+                          "item":  "minecraft:waxed_oxidized_copper_lantern"
+                      }
+            },
+    "pattern":  [
+                    " # ",
+                    "#X#",
+                    " # "
+                ],
+    "result":  {
+                   "item":  "blockus:waxed_oxidized_copper_lantern_block"
+               }
+}

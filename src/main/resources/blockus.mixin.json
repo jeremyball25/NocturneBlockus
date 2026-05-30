@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "com.brand.blockus.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "RedstoneWireBlockMixin",
+    "LanternBlockMixin",
+    "CeilingHangingSignBlockMixin",
+    "BellBlockMixin",
+    "PortalShapeMixin",
+    "BaseFireBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

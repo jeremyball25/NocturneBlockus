@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "X#X",
+    "###",
+    "X#X"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:ender_pearl"
+    },
+    "X": {
+      "item": "minecraft:chorus_fruit"
+    }
+  },
+  "result": {
+    "item": "blockus:stars_block",
+    "count": 16
+  }
+}

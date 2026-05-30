@@ -1,0 +1,6 @@
+{
+  "parent": "blockus:block/template_barrier_side",
+  "textures": {
+    "texture": "blockus:block/road_barrier"
+  }
+}

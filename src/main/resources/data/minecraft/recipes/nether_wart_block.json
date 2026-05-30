@@ -1,0 +1,37 @@
+﻿{
+    "type":  "minecraft:crafting_shapeless",
+    "category":  "building",
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:crimson_roots"
+                        },
+                        {
+                            "item":  "minecraft:crimson_roots"
+                        },
+                        {
+                            "item":  "minecraft:crimson_roots"
+                        },
+                        {
+                            "item":  "minecraft:crimson_roots"
+                        },
+                        {
+                            "item":  "minecraft:crimson_roots"
+                        },
+                        {
+                            "item":  "minecraft:crimson_roots"
+                        },
+                        {
+                            "item":  "minecraft:crimson_roots"
+                        },
+                        {
+                            "item":  "minecraft:crimson_roots"
+                        },
+                        {
+                            "item":  "minecraft:crimson_roots"
+                        }
+                    ],
+    "result":  {
+                   "count":  1,
+                   "item":  "minecraft:nether_wart_block"
+               }
+}

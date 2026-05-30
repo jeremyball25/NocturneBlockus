@@ -1,0 +1,60 @@
+# gradle
+
+.gradle/
+build/
+out/
+classes/
+
+# idea
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# vscode
+
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# fabric
+
+run/
+*.launch
+.cache
+# Gradle / build outputs
+.gradle/
+build/
+out/
+*/build/
+
+# IntelliJ / VS Code
+.idea/
+*.iml
+.vscode/
+
+# Minecraft / run dirs
+run/
+logs/
+crash-reports/
+saves/
+config/
+mods/
+resourcepacks/
+shaderpacks/
+options.txt
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Archives and temporary patch files
+*.zip
+*.rar
+*.7z
+*.patch
+*.rej
+*.orig

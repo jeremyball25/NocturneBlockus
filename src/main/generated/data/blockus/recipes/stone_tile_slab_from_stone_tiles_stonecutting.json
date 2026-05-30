@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  {
+                       "item":  "blockus:stone_tiles"
+                   },
+    "result":  "blockus:stone_tile_slab",
+    "count":  2
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_gold_brick_slab": {
+      "conditions": {
+        "items": [
+          {
+            "items": "blockus:gold_brick_slab"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "blockus:gold_ingot_from_gold_brick_slab"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_gold_brick_slab"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "blockus:gold_ingot_from_gold_brick_slab"
+    ]
+  }
+}

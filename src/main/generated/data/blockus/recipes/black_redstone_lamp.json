@@ -1,0 +1,21 @@
+﻿{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "building",
+    "group":  "redstone_lamps",
+    "key":  {
+                "#":  {
+                          "item":  "minecraft:redstone_lamp"
+                      },
+                "S":  {
+                          "item":  "minecraft:black_dye"
+                      }
+            },
+    "pattern":  [
+                    " S ",
+                    "S#S",
+                    " S "
+                ],
+    "result":  {
+                   "item":  "blockus:black_redstone_lamp"
+               }
+}
