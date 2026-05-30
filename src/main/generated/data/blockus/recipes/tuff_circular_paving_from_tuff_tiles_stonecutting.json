@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "blockus:tuff_tiles"
+  },
+  "result": "blockus:tuff_circular_paving",
+  "count": 1
+}

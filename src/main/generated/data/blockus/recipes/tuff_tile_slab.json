@@ -1,16 +1,15 @@
-﻿{
-    "type":  "minecraft:crafting_shaped",
-    "category":  "building",
-    "key":  {
-                "#":  {
-                          "item":  "blockus:tuff_tiles"
-                      }
-            },
-    "pattern":  [
-                    "###"
-                ],
-    "result":  {
-                   "count":  6,
-                   "item":  "blockus:tuff_tile_slab"
-               }
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "blockus:tuff_tiles"
+    }
+  },
+  "result": {
+    "item": "blockus:tuff_tile_slab",
+    "count": 6
+  }
 }

@@ -1,21 +1,21 @@
-﻿{
-    "type":  "minecraft:crafting_shaped",
-    "category":  "building",
-    "key":  {
-                "#":  {
-                          "item":  "minecraft:deepslate"
-                      },
-                "X":  {
-                          "item":  "minecraft:cobbled_deepslate"
-                      }
-            },
-    "pattern":  [
-                    "X#X",
-                    "# #",
-                    "X#X"
-                ],
-    "result":  {
-                   "count":  2,
-                   "item":  "blockus:sturdy_deepslate"
-               }
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "X#X",
+    "# #",
+    "X#X"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:deepslate"
+    },
+    "X": {
+      "item": "minecraft:cobbled_deepslate"
+    }
+  },
+  "result": {
+    "item": "blockus:sturdy_deepslate",
+    "count": 2
+  }
 }

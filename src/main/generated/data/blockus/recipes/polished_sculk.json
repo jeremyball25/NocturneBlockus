@@ -1,17 +1,16 @@
-﻿{
-    "type":  "minecraft:crafting_shaped",
-    "category":  "building",
-    "key":  {
-                "S":  {
-                          "item":  "minecraft:sculk"
-                      }
-            },
-    "pattern":  [
-                    "SS",
-                    "SS"
-                ],
-    "result":  {
-                   "count":  4,
-                   "item":  "blockus:polished_sculk"
-               }
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:sculk"
+    }
+  },
+  "result": {
+    "item": "blockus:polished_sculk",
+    "count": 4
+  }
 }

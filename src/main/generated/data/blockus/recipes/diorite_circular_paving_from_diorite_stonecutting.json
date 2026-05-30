@@ -1,8 +1,0 @@
-﻿{
-    "type":  "minecraft:stonecutting",
-    "ingredient":  {
-                       "item":  "minecraft:diorite"
-                   },
-    "result":  "blockus:diorite_circular_paving",
-    "count":  1
-}

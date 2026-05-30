@@ -1,8 +1,8 @@
-﻿{
-    "type":  "minecraft:stonecutting",
-    "ingredient":  {
-                       "item":  "minecraft:tuff"
-                   },
-    "result":  "blockus:tuff_pillar",
-    "count":  1
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "minecraft:tuff"
+  },
+  "result": "blockus:tuff_pillar",
+  "count": 1
 }

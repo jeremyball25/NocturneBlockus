@@ -1,8 +1,0 @@
-﻿{
-    "type":  "minecraft:stonecutting",
-    "ingredient":  {
-                       "item":  "minecraft:granite"
-                   },
-    "result":  "blockus:granite_circular_paving",
-    "count":  1
-}

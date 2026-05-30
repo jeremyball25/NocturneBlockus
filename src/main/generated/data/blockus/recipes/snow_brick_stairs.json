@@ -1,18 +1,17 @@
-﻿{
-    "type":  "minecraft:crafting_shaped",
-    "category":  "building",
-    "key":  {
-                "#":  {
-                          "item":  "blockus:snow_bricks"
-                      }
-            },
-    "pattern":  [
-                    "#  ",
-                    "## ",
-                    "###"
-                ],
-    "result":  {
-                   "count":  4,
-                   "item":  "blockus:snow_brick_stairs"
-               }
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "B  ",
+    "BB ",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "blockus:snow_bricks"
+    }
+  },
+  "result": {
+    "item": "blockus:snow_brick_stairs",
+    "count": 4
+  }
 }

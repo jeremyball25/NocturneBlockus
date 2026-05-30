@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "blockus:tuff_tiles"
+  },
+  "result": "blockus:mossy_tuff_brick_slab",
+  "count": 2
+}

@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "blockus:cracked_obsidian_bricks",
+    "blockus:glowing_obsidian",
+    "blockus:obsidian_brick_slab",
+    "blockus:obsidian_brick_stairs",
+    "blockus:obsidian_brick_wall",
+    "blockus:obsidian_bricks",
+    "blockus:obsidian_circular_paving",
+    "blockus:obsidian_pillar",
+    "blockus:obsidian_reinforced_door",
+    "blockus:obsidian_reinforced_trapdoor",
+    "blockus:small_obsidian_brick_slab",
+    "blockus:small_obsidian_brick_stairs",
+    "blockus:small_obsidian_brick_wall",
+    "blockus:small_obsidian_bricks"
+  ]
+}

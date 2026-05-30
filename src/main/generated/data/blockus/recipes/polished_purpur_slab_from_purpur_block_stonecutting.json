@@ -1,8 +1,8 @@
-﻿{
-    "type":  "minecraft:stonecutting",
-    "ingredient":  {
-                       "item":  "minecraft:purpur_block"
-                   },
-    "result":  "blockus:polished_purpur_slab",
-    "count":  2
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "minecraft:purpur_block"
+  },
+  "result": "blockus:polished_purpur_slab",
+  "count": 2
 }

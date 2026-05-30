@@ -110,4 +110,3 @@ public record WoodBundle(
     }
 }
 
-

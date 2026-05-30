@@ -1,17 +1,16 @@
-﻿{
-    "type":  "minecraft:crafting_shaped",
-    "category":  "misc",
-    "key":  {
-                "#":  {
-                          "item":  "blockus:cobbled_deepslate_bricks"
-                      }
-            },
-    "pattern":  [
-                    "###",
-                    "###"
-                ],
-    "result":  {
-                   "count":  6,
-                   "item":  "blockus:cobbled_deepslate_brick_wall"
-               }
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "blockus:cobbled_deepslate_bricks"
+    }
+  },
+  "result": {
+    "item": "blockus:cobbled_deepslate_brick_wall",
+    "count": 6
+  }
 }

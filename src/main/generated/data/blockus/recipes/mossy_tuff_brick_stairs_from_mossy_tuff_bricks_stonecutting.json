@@ -1,8 +1,8 @@
-﻿{
-    "type":  "minecraft:stonecutting",
-    "ingredient":  {
-                       "item":  "blockus:mossy_tuff_bricks"
-                   },
-    "result":  "blockus:mossy_tuff_brick_stairs",
-    "count":  1
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "blockus:mossy_tuff_bricks"
+  },
+  "result": "blockus:mossy_tuff_brick_stairs",
+  "count": 1
 }

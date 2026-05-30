@@ -1,8 +1,8 @@
-﻿{
-    "type":  "minecraft:stonecutting",
-    "ingredient":  {
-                       "item":  "blockus:viridite_bricks"
-                   },
-    "result":  "blockus:chiseled_viridite_pillar",
-    "count":  1
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "blockus:viridite_bricks"
+  },
+  "result": "blockus:chiseled_viridite_pillar",
+  "count": 1
 }

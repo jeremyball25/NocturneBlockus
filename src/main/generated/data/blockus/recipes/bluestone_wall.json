@@ -1,17 +1,16 @@
-﻿{
-    "type":  "minecraft:crafting_shaped",
-    "category":  "misc",
-    "key":  {
-                "#":  {
-                          "item":  "blockus:bluestone"
-                      }
-            },
-    "pattern":  [
-                    "###",
-                    "###"
-                ],
-    "result":  {
-                   "count":  6,
-                   "item":  "blockus:bluestone_wall"
-               }
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "blockus:bluestone"
+    }
+  },
+  "result": {
+    "item": "blockus:bluestone_wall",
+    "count": 6
+  }
 }

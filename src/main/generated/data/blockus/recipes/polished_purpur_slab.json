@@ -1,16 +1,15 @@
-﻿{
-    "type":  "minecraft:crafting_shaped",
-    "category":  "building",
-    "key":  {
-                "#":  {
-                          "item":  "blockus:polished_purpur"
-                      }
-            },
-    "pattern":  [
-                    "###"
-                ],
-    "result":  {
-                   "count":  6,
-                   "item":  "blockus:polished_purpur_slab"
-               }
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "blockus:polished_purpur"
+    }
+  },
+  "result": {
+    "item": "blockus:polished_purpur_slab",
+    "count": 6
+  }
 }

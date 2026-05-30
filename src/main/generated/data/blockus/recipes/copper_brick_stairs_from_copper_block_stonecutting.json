@@ -1,8 +1,0 @@
-﻿{
-    "type":  "minecraft:stonecutting",
-    "ingredient":  {
-                       "item":  "minecraft:copper_block"
-                   },
-    "result":  "blockus:copper_brick_stairs",
-    "count":  4
-}

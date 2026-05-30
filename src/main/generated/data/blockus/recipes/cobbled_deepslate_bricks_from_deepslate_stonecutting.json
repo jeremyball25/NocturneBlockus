@@ -1,8 +1,0 @@
-﻿{
-    "type":  "minecraft:stonecutting",
-    "ingredient":  {
-                       "item":  "minecraft:deepslate"
-                   },
-    "result":  "blockus:cobbled_deepslate_bricks",
-    "count":  1
-}

@@ -1,16 +1,15 @@
-﻿{
-    "type":  "minecraft:crafting_shaped",
-    "category":  "building",
-    "key":  {
-                "#":  {
-                          "item":  "blockus:polished_netherrack"
-                      }
-            },
-    "pattern":  [
-                    "###"
-                ],
-    "result":  {
-                   "count":  6,
-                   "item":  "blockus:polished_netherrack_slab"
-               }
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "blockus:polished_netherrack"
+    }
+  },
+  "result": {
+    "item": "blockus:polished_netherrack_slab",
+    "count": 6
+  }
 }

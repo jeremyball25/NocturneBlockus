@@ -1,16 +1,15 @@
-﻿{
-    "type":  "minecraft:crafting_shaped",
-    "category":  "building",
-    "key":  {
-                "#":  {
-                          "item":  "blockus:small_obsidian_bricks"
-                      }
-            },
-    "pattern":  [
-                    "###"
-                ],
-    "result":  {
-                   "count":  6,
-                   "item":  "blockus:small_obsidian_brick_slab"
-               }
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "blockus:small_obsidian_bricks"
+    }
+  },
+  "result": {
+    "item": "blockus:small_obsidian_brick_slab",
+    "count": 6
+  }
 }

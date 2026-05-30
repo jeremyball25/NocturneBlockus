@@ -1,0 +1,69 @@
+Blockus Viridite + Phantom Purpur recipe patch applied.
+
+Deleted old Phantom Purpur recipe files:
+- src/main/generated/data/blockus/recipes/chiseled_phantom_purpur_from_soul_sand.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_block_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_brick_slab.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_brick_slab_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_brick_slab_from_phantom_purpur_bricks_stonecutting.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_brick_stairs.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_brick_stairs_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_brick_stairs_from_phantom_purpur_bricks_stonecutting.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_brick_wall.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_brick_wall_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_brick_wall_from_phantom_purpur_bricks_stonecutting.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_bricks_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_lines_from_soul_sand.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_pillar_from_soul_sand.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_slab.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_slab_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_squares_from_soul_sand.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_stairs.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_stairs_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/polished_phantom_purpur_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/polished_phantom_purpur_slab.json
+- src/main/generated/data/blockus/recipes/polished_phantom_purpur_slab_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/polished_phantom_purpur_slab_from_polished_phantom_purpur_stonecutting.json
+- src/main/generated/data/blockus/recipes/polished_phantom_purpur_stairs.json
+- src/main/generated/data/blockus/recipes/polished_phantom_purpur_stairs_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/polished_phantom_purpur_stairs_from_polished_phantom_purpur_stonecutting.json
+- src/main/generated/data/blockus/recipes/polished_phantom_purpur_wall.json
+- src/main/generated/data/blockus/recipes/polished_phantom_purpur_wall_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/polished_phantom_purpur_wall_from_polished_phantom_purpur_stonecutting.json
+- src/main/generated/data/blockus/recipes/small_phantom_purpur_brick_slab.json
+- src/main/generated/data/blockus/recipes/small_phantom_purpur_brick_slab_from_phantom_purpur_bricks_stonecutting.json
+- src/main/generated/data/blockus/recipes/small_phantom_purpur_brick_slab_from_small_phantom_purpur_bricks_stonecutting.json
+- src/main/generated/data/blockus/recipes/small_phantom_purpur_brick_stairs.json
+- src/main/generated/data/blockus/recipes/small_phantom_purpur_brick_stairs_from_phantom_purpur_bricks_stonecutting.json
+- src/main/generated/data/blockus/recipes/small_phantom_purpur_brick_stairs_from_small_phantom_purpur_bricks_stonecutting.json
+- src/main/generated/data/blockus/recipes/small_phantom_purpur_brick_wall.json
+- src/main/generated/data/blockus/recipes/small_phantom_purpur_brick_wall_from_phantom_purpur_bricks_stonecutting.json
+- src/main/generated/data/blockus/recipes/small_phantom_purpur_brick_wall_from_small_phantom_purpur_bricks_stonecutting.json
+- src/main/generated/data/blockus/recipes/small_phantom_purpur_bricks_from_phantom_purpur_bricks_stonecutting.json
+
+Written recipe files:
+- src/main/generated/data/blockus/recipes/phantom_purpur_block.json
+- src/main/generated/data/blockus/recipes/viridite.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_slab_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_stairs_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_bricks_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_brick_slab_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_brick_stairs_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_brick_wall_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/small_phantom_purpur_bricks_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/small_phantom_purpur_brick_slab_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/small_phantom_purpur_brick_stairs_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/small_phantom_purpur_brick_wall_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/polished_phantom_purpur_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/polished_phantom_purpur_slab_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/polished_phantom_purpur_stairs_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/polished_phantom_purpur_wall_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_pillar_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/chiseled_phantom_purpur_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_squares_from_phantom_purpur_block_stonecutting.json
+- src/main/generated/data/blockus/recipes/phantom_purpur_lines_from_phantom_purpur_block_stonecutting.json
+
+Notes:
+- Viridite recipe: 8 deepslate + 1 green dye -> 8 blockus:viridite.
+- Phantom Purpur Block recipe: 8 purpur blocks + 1 phantom membrane -> 8 blockus:phantom_purpur_block.
+- Every Phantom Purpur derivative recipe generated here uses blockus:phantom_purpur_block as the stonecutter input.

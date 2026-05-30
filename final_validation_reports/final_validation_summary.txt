@@ -1,0 +1,117 @@
+Blockus final validation summary
+==================================
+FAIL: 0
+WARN: 1
+
+[PASS] Project root build.gradle
+  Found build.gradle.
+[PASS] fabric.mod.json
+  Found Fabric metadata.
+[PASS] Generated resources included
+  build.gradle includes src/main/generated as a resources srcDir.
+[PASS] Pickaxe tag source
+  Found plural pickaxe tag at resources path.
+[PASS] Stale singular mining tag path
+  No singular generated pickaxe tag found.
+[PASS] Recipe present: Viridite base
+  src/main/generated/data/blockus/recipes/viridite.json
+[PASS] Recipe present: Phantom Purpur Block base
+  src/main/generated/data/blockus/recipes/phantom_purpur_block.json
+[PASS] Recipe present: Mossy Tuff Brick Slab stonecutting
+  src/main/generated/data/blockus/recipes/mossy_tuff_brick_slab_from_mossy_tuff_bricks_stonecutting.json
+[PASS] Recipe present: Mossy Tuff Brick Stairs stonecutting
+  src/main/generated/data/blockus/recipes/mossy_tuff_brick_stairs_from_mossy_tuff_bricks_stonecutting.json
+[PASS] Recipe present: Tuff Tiles from Tuff
+  src/main/generated/data/blockus/recipes/tuff_tiles_from_tuff_stonecutting.json
+[PASS] Recipe present: Cobbled Deepslate Bricks from Cobbled Deepslate
+  src/main/generated/data/blockus/recipes/cobbled_deepslate_bricks_from_cobbled_deepslate_stonecutting.json
+[PASS] Recipe present: Obsidian Bricks from Obsidian
+  src/main/generated/data/blockus/recipes/obsidian_bricks_from_obsidian_stonecutting.json
+[PASS] Recipe present: Ice Bricks from Ice
+  src/main/generated/data/blockus/recipes/ice_bricks_from_ice_stonecutting.json
+[PASS] Phantom Purpur derivative inputs
+  All checked phantom purpur derivative recipes appear to derive from phantom purpur sources.
+[PASS] Amethyst removed
+  No amethyst registration/resource files detected.
+[PASS] Built JAR found
+  C:\Users\death\Documents\Blockus-26.1\Blockus-26.1\build\libs\blockus-2.18.1+1.20.1.jar
+[PASS] JAR pickaxe tag plural path
+  data/minecraft/tags/blocks/mineable/pickaxe.json is present.
+[PASS] JAR stale singular pickaxe tag
+  No singular pickaxe tag in JAR.
+[PASS] JAR recipe: Viridite base
+  data/blockus/recipes/viridite.json
+[PASS] JAR recipe: Phantom Purpur Block base
+  data/blockus/recipes/phantom_purpur_block.json
+[PASS] JAR recipe: Mossy Tuff Brick Slab stonecutting
+  data/blockus/recipes/mossy_tuff_brick_slab_from_mossy_tuff_bricks_stonecutting.json
+[PASS] JAR recipe: Mossy Tuff Brick Stairs stonecutting
+  data/blockus/recipes/mossy_tuff_brick_stairs_from_mossy_tuff_bricks_stonecutting.json
+[PASS] JAR recipe: Tuff Tiles from Tuff
+  data/blockus/recipes/tuff_tiles_from_tuff_stonecutting.json
+[PASS] JAR recipe: Cobbled Deepslate Bricks from Cobbled Deepslate
+  data/blockus/recipes/cobbled_deepslate_bricks_from_cobbled_deepslate_stonecutting.json
+[PASS] JAR recipe: Obsidian Bricks from Obsidian
+  data/blockus/recipes/obsidian_bricks_from_obsidian_stonecutting.json
+[PASS] JAR recipe: Ice Bricks from Ice
+  data/blockus/recipes/ice_bricks_from_ice_stonecutting.json
+[PASS] JAR amethyst removed
+  No amethyst entries in JAR.
+[WARN] Git working tree
+  Uncommitted changes exist:
+ M README.md
+ M gradle.properties
+ D src/main/generated/assets/blockus/blockstates/amethyst_brick_slab.json
+ D src/main/generated/assets/blockus/blockstates/amethyst_brick_stairs.json
+ D src/main/generated/assets/blockus/blockstates/amethyst_brick_wall.json
+ D src/main/generated/assets/blockus/blockstates/amethyst_bricks.json
+ D src/main/generated/assets/blockus/blockstates/amethyst_lamp.json
+ D src/main/generated/assets/blockus/blockstates/amethyst_lantern.json
+ D src/main/generated/assets/blockus/blockstates/amethyst_lantern_block.json
+ D src/main/generated/assets/blockus/blockstates/amethyst_pillar.json
+ D src/main/generated/assets/blockus/blockstates/chiseled_amethyst.json
+ D src/main/generated/assets/blockus/blockstates/polished_amethyst.json
+ D src/main/generated/assets/blockus/blockstates/polished_amethyst_slab.json
+ D src/main/generated/assets/blockus/blockstates/polished_amethyst_stairs.json
+ D src/main/generated/assets/blockus/blockstates/polished_amethyst_wall.json
+ D src/main/generated/assets/blockus/items/amethyst_brick_slab.json
+ D src/main/generated/assets/blockus/items/amethyst_brick_stairs.json
+ D src/main/generated/assets/blockus/items/amethyst_brick_wall.json
+ D src/main/generated/assets/blockus/items/amethyst_bricks.json
+ D src/main/generated/assets/blockus/items/amethyst_lamp.json
+ D src/main/generated/assets/blockus/items/amethyst_lantern.json
+ D src/main/generated/assets/blockus/items/amethyst_lantern_block.json
+ D src/main/generated/assets/blockus/items/amethyst_pillar.json
+ D src/main/generated/assets/blockus/items/chiseled_amethyst.json
+ D src/main/generated/assets/blockus/items/polished_amethyst.json
+ D src/main/generated/assets/blockus/items/polished_amethyst_slab.json
+ D src/main/generated/assets/blockus/items/polished_amethyst_stairs.json
+ D src/main/generated/assets/blockus/items/polished_amethyst_wall.json
+ M src/main/generated/assets/blockus/lang/en_us.json
+ D src/main/generated/assets/blockus/models/block/amethyst_brick_slab.json
+ D src/main/generated/assets/blockus/models/block/amethyst_brick_slab_top.json
+ D src/main/generated/assets/blockus/models/block/amethyst_brick_stairs.json
+ D src/main/generated/assets/blockus/models/block/amethyst_brick_stairs_inner.json
+ D src/main/generated/assets/blockus/models/block/amethyst_brick_stairs_outer.json
+ D src/main/generated/assets/blockus/models/block/amethyst_brick_wall_inventory.json
+ D src/main/generated/assets/blockus/models/block/amethyst_brick_wall_post.json
+ D src/main/generated/assets/blockus/models/block/amethyst_brick_wall_side.json
+ D src/main/generated/assets/blockus/models/block/amethyst_brick_wall_side_tall.json
+ D src/main/generated/assets/blockus/models/block/amethyst_bricks.json
+ D src/main/generated/assets/blockus/models/block/amethyst_lamp.json
+ D src/main/generated/assets/blockus/models/block/amethyst_lamp_high.json
+ D src/main/generated/assets/blockus/models/block/amethyst_lamp_low.json
+ D src/main/generated/assets/blockus/models/block/amethyst_lamp_medium.json
+ D src/main/generated/assets/blockus/models/block/amethyst_lantern.json
+ D src/main/generated/assets/blockus/models/block/amethyst_lantern_block.json
+ D src/main/generated/assets/blockus/models/block/amethyst_lantern_hanging.json
+ D src/main/generated/assets/blockus/models/block/amethyst_pillar.json
+ D src/main/generated/assets/blockus/models/block/amethyst_pillar_horizontal.json
+ D src/main/generated/assets/blockus/models/block/chiseled_amethyst.json
+ D src/main/generated/assets/blockus/models/block/polished_amethyst.json
+ D src/main/generated/assets/blockus/models/block/polished_amethyst_slab.json
+ D src/main/generated/assets/blockus/models/block/polished_amethyst_slab_top.json
+ D src/main/generated/assets/blockus/models/block/polished_amethyst_stairs.json
+ D src/main/generated/assets/blockus/models/block/polished_amethyst_stairs_inner.json
+ D src/main/generated/assets/blockus/models/block/polished_amethyst_stairs_outer.json
+ D src/main/generated/assets/blockus/models/bl

@@ -1,16 +1,15 @@
-﻿{
-    "type":  "minecraft:crafting_shaped",
-    "category":  "building",
-    "key":  {
-                "#":  {
-                          "item":  "blockus:mossy_tuff_bricks"
-                      }
-            },
-    "pattern":  [
-                    "###"
-                ],
-    "result":  {
-                   "count":  6,
-                   "item":  "blockus:mossy_tuff_brick_slab"
-               }
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "blockus:mossy_tuff_bricks"
+    }
+  },
+  "result": {
+    "item": "blockus:mossy_tuff_brick_slab",
+    "count": 6
+  }
 }

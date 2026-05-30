@@ -1,0 +1,25 @@
+Final cleanup next-steps report
+===============================
+
+Deleted paths/files: 2
+  D src\main\java\com\brand\blockus\blocks\base\amethyst
+  D audit_reports
+
+Modified files: 14
+  M src\main\java\com\brand\blockus\blocks\base\NetherStarBlock.java
+  M src\main\java\com\brand\blockus\blocks\base\PaperLampBlock.java
+  M src\main\java\com\brand\blockus\blocks\base\PostBlock.java
+  M src\main\java\com\brand\blockus\blocks\base\asphalt\AsphaltStairs.java
+  M src\main\java\com\brand\blockus\blocks\base\redstone\RedstoneLantern.java
+  M src\main\java\com\brand\blockus\blocks\base\redstone\RedstonePumpkinBlock.java
+  M src\main\java\com\brand\blockus\datagen\family\BlockusFamilies.java
+  M src\main\java\com\brand\blockus\itemgroups\content\ColoredGroups.java
+  M src\main\java\com\brand\blockus\registry\content\bundles\AsphaltBundle.java
+  M src\main\java\com\brand\blockus\registry\content\bundles\BSSWBundle.java
+  M src\main\java\com\brand\blockus\registry\content\bundles\PottedLargeBundle.java
+  M src\main\java\com\brand\blockus\registry\content\bundles\StainedBSSWBundle.java
+  M src\main\java\com\brand\blockus\registry\content\bundles\WoodBundle.java
+  M src\main\java\com\brand\blockus\utils\helper\BlockFactory.java
+
+Remaining src/main files containing both 'blockus:' and 'amethyst': 0
+

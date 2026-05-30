@@ -1,17 +1,16 @@
-﻿{
-    "type":  "minecraft:crafting_shaped",
-    "category":  "misc",
-    "key":  {
-                "#":  {
-                          "item":  "blockus:polished_sculk"
-                      }
-            },
-    "pattern":  [
-                    "###",
-                    "###"
-                ],
-    "result":  {
-                   "count":  6,
-                   "item":  "blockus:polished_sculk_wall"
-               }
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "blockus:polished_sculk"
+    }
+  },
+  "result": {
+    "item": "blockus:polished_sculk_wall",
+    "count": 6
+  }
 }

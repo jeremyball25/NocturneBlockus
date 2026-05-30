@@ -1,8 +1,0 @@
-﻿{
-    "type":  "minecraft:stonecutting",
-    "ingredient":  {
-                       "item":  "blockus:purpur_bricks"
-                   },
-    "result":  "minecraft:purpur_pillar",
-    "count":  1
-}

@@ -1,8 +1,0 @@
-﻿{
-    "type":  "minecraft:stonecutting",
-    "ingredient":  {
-                       "item":  "minecraft:resin_bricks"
-                   },
-    "result":  "blockus:large_resin_brick_wall",
-    "count":  1
-}

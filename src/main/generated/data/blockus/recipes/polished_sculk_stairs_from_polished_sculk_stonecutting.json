@@ -1,8 +1,8 @@
-﻿{
-    "type":  "minecraft:stonecutting",
-    "ingredient":  {
-                       "item":  "blockus:polished_sculk"
-                   },
-    "result":  "blockus:polished_sculk_stairs",
-    "count":  1
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "blockus:polished_sculk"
+  },
+  "result": "blockus:polished_sculk_stairs",
+  "count": 1
 }

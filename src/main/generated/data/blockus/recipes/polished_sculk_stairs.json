@@ -1,18 +1,17 @@
-﻿{
-    "type":  "minecraft:crafting_shaped",
-    "category":  "building",
-    "key":  {
-                "#":  {
-                          "item":  "blockus:polished_sculk"
-                      }
-            },
-    "pattern":  [
-                    "#  ",
-                    "## ",
-                    "###"
-                ],
-    "result":  {
-                   "count":  4,
-                   "item":  "blockus:polished_sculk_stairs"
-               }
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "B  ",
+    "BB ",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "blockus:polished_sculk"
+    }
+  },
+  "result": {
+    "item": "blockus:polished_sculk_stairs",
+    "count": 4
+  }
 }

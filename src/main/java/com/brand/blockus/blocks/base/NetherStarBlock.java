@@ -1,6 +1,5 @@
 package com.brand.blockus.blocks.base;
 
-
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;

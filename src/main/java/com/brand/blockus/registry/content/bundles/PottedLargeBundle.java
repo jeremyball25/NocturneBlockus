@@ -24,7 +24,6 @@ public record PottedLargeBundle(
         public final String type;
         public final Block plant;
 
-
         public Builder(String type, Block plant) {
             this.type = type;
             this.plant = plant;

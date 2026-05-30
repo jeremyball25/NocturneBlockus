@@ -1,18 +1,17 @@
-﻿{
-    "type":  "minecraft:crafting_shaped",
-    "category":  "building",
-    "key":  {
-                "#":  {
-                          "item":  "blockus:bluestone_tiles"
-                      }
-            },
-    "pattern":  [
-                    "#  ",
-                    "## ",
-                    "###"
-                ],
-    "result":  {
-                   "count":  4,
-                   "item":  "blockus:bluestone_tile_stairs"
-               }
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "B  ",
+    "BB ",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "blockus:bluestone_tiles"
+    }
+  },
+  "result": {
+    "item": "blockus:bluestone_tile_stairs",
+    "count": 4
+  }
 }

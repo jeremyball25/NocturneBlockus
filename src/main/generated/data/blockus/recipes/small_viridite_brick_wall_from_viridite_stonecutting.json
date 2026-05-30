@@ -1,8 +1,0 @@
-﻿{
-    "type":  "minecraft:stonecutting",
-    "ingredient":  {
-                       "item":  "blockus:viridite"
-                   },
-    "result":  "blockus:small_viridite_brick_wall",
-    "count":  1
-}

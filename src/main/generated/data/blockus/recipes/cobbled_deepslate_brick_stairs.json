@@ -1,18 +1,17 @@
-﻿{
-    "type":  "minecraft:crafting_shaped",
-    "category":  "building",
-    "key":  {
-                "#":  {
-                          "item":  "blockus:cobbled_deepslate_bricks"
-                      }
-            },
-    "pattern":  [
-                    "#  ",
-                    "## ",
-                    "###"
-                ],
-    "result":  {
-                   "count":  4,
-                   "item":  "blockus:cobbled_deepslate_brick_stairs"
-               }
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "B  ",
+    "BB ",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "blockus:cobbled_deepslate_bricks"
+    }
+  },
+  "result": {
+    "item": "blockus:cobbled_deepslate_brick_stairs",
+    "count": 4
+  }
 }

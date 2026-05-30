@@ -1,17 +1,16 @@
-﻿{
-    "type":  "minecraft:crafting_shaped",
-    "category":  "misc",
-    "key":  {
-                "#":  {
-                          "item":  "blockus:polished_viridite"
-                      }
-            },
-    "pattern":  [
-                    "###",
-                    "###"
-                ],
-    "result":  {
-                   "count":  6,
-                   "item":  "blockus:polished_viridite_wall"
-               }
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "blockus:polished_viridite"
+    }
+  },
+  "result": {
+    "item": "blockus:polished_viridite_wall",
+    "count": 6
+  }
 }

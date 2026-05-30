@@ -1,8 +1,0 @@
-﻿{
-    "type":  "minecraft:stonecutting",
-    "ingredient":  {
-                       "item":  "minecraft:warped_wart_block"
-                   },
-    "result":  "blockus:warped_wart_brick_wall",
-    "count":  1
-}

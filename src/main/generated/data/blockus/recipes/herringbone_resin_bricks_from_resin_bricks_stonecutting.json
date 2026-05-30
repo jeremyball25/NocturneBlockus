@@ -1,8 +1,0 @@
-﻿{
-    "type":  "minecraft:stonecutting",
-    "ingredient":  {
-                       "item":  "minecraft:resin_bricks"
-                   },
-    "result":  "blockus:herringbone_resin_bricks",
-    "count":  1
-}

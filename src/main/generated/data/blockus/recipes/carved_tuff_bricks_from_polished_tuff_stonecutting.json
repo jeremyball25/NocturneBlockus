@@ -1,8 +1,0 @@
-﻿{
-    "type":  "minecraft:stonecutting",
-    "ingredient":  {
-                       "item":  "minecraft:polished_tuff"
-                   },
-    "result":  "blockus:carved_tuff_bricks",
-    "count":  1
-}

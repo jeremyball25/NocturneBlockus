@@ -1,7 +1,6 @@
-﻿{
+{
   "replace": false,
   "values": [
-    "blockus:amethyst_brick_wall",
     "blockus:blaze_brick_wall",
     "blockus:bluestone_brick_wall",
     "blockus:bluestone_tile_wall",
@@ -14,7 +13,6 @@
     "blockus:netherrack_brick_wall",
     "blockus:obsidian_brick_wall",
     "blockus:phantom_purpur_brick_wall",
-    "blockus:polished_amethyst_wall",
     "blockus:polished_bluestone_wall",
     "blockus:polished_netherrack_wall",
     "blockus:polished_phantom_purpur_wall",

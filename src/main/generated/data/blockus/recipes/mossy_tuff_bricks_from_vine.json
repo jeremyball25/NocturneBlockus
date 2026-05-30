@@ -1,10 +1,8 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "category": "building",
-  "group": "mossy_tuff_bricks",
   "ingredients": [
     {
-      "item": "minecraft:tuff"
+      "item": "blockus:tuff_tiles"
     },
     {
       "item": "minecraft:vine"

@@ -1,17 +1,16 @@
-﻿{
-    "type":  "minecraft:crafting_shaped",
-    "category":  "building",
-    "key":  {
-                "S":  {
-                          "item":  "blockus:viridite"
-                      }
-            },
-    "pattern":  [
-                    "SS",
-                    "SS"
-                ],
-    "result":  {
-                   "count":  4,
-                   "item":  "blockus:polished_viridite"
-               }
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "VV",
+    "VV"
+  ],
+  "key": {
+    "V": {
+      "item": "blockus:viridite"
+    }
+  },
+  "result": {
+    "item": "blockus:polished_viridite",
+    "count": 4
+  }
 }

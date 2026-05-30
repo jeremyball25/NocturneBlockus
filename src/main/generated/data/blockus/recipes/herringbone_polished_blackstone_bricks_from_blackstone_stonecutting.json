@@ -1,8 +1,0 @@
-﻿{
-    "type":  "minecraft:stonecutting",
-    "ingredient":  {
-                       "item":  "minecraft:blackstone"
-                   },
-    "result":  "blockus:herringbone_polished_blackstone_bricks",
-    "count":  1
-}

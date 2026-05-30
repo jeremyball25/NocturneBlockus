@@ -22,4 +22,3 @@ public class RedstoneLantern extends LanternBlock {
 
 }
 
-

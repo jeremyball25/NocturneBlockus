@@ -1,8 +1,0 @@
-﻿{
-    "type":  "minecraft:stonecutting",
-    "ingredient":  {
-                       "item":  "blockus:limestone_pillar"
-                   },
-    "result":  "blockus:chiseled_limestone_pillar",
-    "count":  1
-}

@@ -1,0 +1,24 @@
+Blockus refined recipe cleanup summary
+=====================================
+
+Input audit report totals:
+- recipe_index.csv rows: 3364
+- stale_recipe_outputs.csv rows: 3074 / unique recipe files: 3074
+- invalid_recipe_references.csv rows: 2067 / unique recipe files: 2063
+
+Refined categories by unique recipe file:
+- delete_stale_output: 3074
+- delete_invalid_vanilla_output: 85
+- delete_invalid_has_clean_alternative: 43
+- manual_repair_live_output: 47
+
+Recommended first action:
+1. Run the script in plan mode.
+2. Run --apply-safe.
+3. Rerun audit_blockus.py.
+4. Review audit_reports/manual_recipe_repairs.csv for the remaining live blocks whose only recipes reference removed ingredients.
+
+Why not delete everything?
+- 47 recipe files output currently included Blockus blocks but reference missing source blocks.
+- Deleting them is safe for load errors, but would make 23 included block outputs have no recipe path.
+- The toolkit leaves those for manual recipe design unless you pass --apply-strict.

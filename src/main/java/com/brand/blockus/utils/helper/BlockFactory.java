@@ -2,9 +2,6 @@ package com.brand.blockus.utils.helper;
 
 import com.brand.blockus.blocks.base.LargeFlowerPotBlock;
 import com.brand.blockus.blocks.base.SmallHedgeBlock;
-import com.brand.blockus.blocks.base.amethyst.AmethystSlabBlock;
-import com.brand.blockus.blocks.base.amethyst.AmethystStairsBlock;
-import com.brand.blockus.blocks.base.amethyst.AmethystWallBlock;
 import com.brand.blockus.blocks.base.redstone.RedstoneSlabBlock;
 import com.brand.blockus.blocks.base.redstone.RedstoneStairsBlock;
 import com.brand.blockus.blocks.base.redstone.RedstoneWallBlock;
@@ -107,9 +104,7 @@ public class BlockFactory {
     // Slab
     public static Block slab(String baseId, Block base) {
         String slabId = replaceId(baseId) + "_slab";
-        if (BlockChecker.isAmethyst(baseId)) {
-            return copy(base).factory(AmethystSlabBlock::new).register(slabId);
-        } else if (BlockChecker.isRedstone(baseId)) {
+        if (BlockChecker.isRedstone(baseId)) {
             return copy(base).factory(RedstoneSlabBlock::new).register(slabId);
         } else {
             return copy(base).factory(SlabBlock::new).register(slabId);
@@ -123,9 +118,7 @@ public class BlockFactory {
     // Stairs
     public static Block stairs(String baseId, Block base) {
         String stairsId = replaceId(baseId) + "_stairs";
-        if (BlockChecker.isAmethyst(baseId)) {
-            return copy(base).factory(properties -> new AmethystStairsBlock(base.defaultBlockState(), properties)).register(stairsId);
-        } else if (BlockChecker.isRedstone(baseId)) {
+        if (BlockChecker.isRedstone(baseId)) {
             return copy(base).factory(properties -> new RedstoneStairsBlock(base.defaultBlockState(), properties)).register(stairsId);
         } else {
             return copy(base).factory(properties -> new StairBlock(base.defaultBlockState(), properties)).register(stairsId);
@@ -139,9 +132,7 @@ public class BlockFactory {
     // Wall
     public static Block wall(String baseId, Block base) {
         String wallId = replaceId(baseId) + "_wall";
-        if (BlockChecker.isAmethyst(baseId)) {
-            return copy(base).factory(AmethystWallBlock::new).register(wallId);
-        } else if (BlockChecker.isRedstone(baseId)) {
+        if (BlockChecker.isRedstone(baseId)) {
             return copy(base).factory(RedstoneWallBlock::new).register(wallId);
         } else {
             return copy(base).factory(WallBlock::new).register(wallId);

@@ -36,7 +36,6 @@ public record StainedBSSWBundle(Map<DyeColor, BSSWBundle> colorMap) {
         private boolean includeWall = true;
         private boolean useMapColor = false;
 
-
         public Builder(String id, Map<DyeColor, Block> baseBlockColorMap) {
             this.id = id;
             this.baseBlockColorMap = baseBlockColorMap;

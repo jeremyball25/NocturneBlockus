@@ -22,4 +22,3 @@ public class RedstonePumpkinBlock extends CarvedPumpkinBlock {
 
 }
 
-

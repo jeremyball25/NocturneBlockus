@@ -1,21 +1,24 @@
-﻿{
-    "type":  "minecraft:crafting_shaped",
-    "category":  "building",
-    "key":  {
-                "#":  {
-                          "item":  "minecraft:sculk"
-                      },
-                "S":  {
-                          "item":  "minecraft:deepslate"
-                      }
-            },
-    "pattern":  [
-                    " S ",
-                    "S#S",
-                    " S "
-                ],
-    "result":  {
-                   "count":  4,
-                   "item":  "blockus:viridite"
-               }
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "DSD",
+    "SGS",
+    "DSD"
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:deepslate"
+    },
+    "G": {
+      "item": "minecraft:black_dye"
+    },
+    "S": {
+      "item": "minecraft:sculk"
+    }
+  },
+  "result": {
+    "item": "blockus:viridite",
+    "count": 8
+  }
 }

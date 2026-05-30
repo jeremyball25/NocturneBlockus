@@ -12,7 +12,6 @@ import java.util.Collection;
 
 public class ColoredGroups {
 
-
     public static void init() {
     }
 
